@@ -1,0 +1,11 @@
+{
+  "image": "a made-up Prevagen ad (rendered for testing)",
+  "note": "Generalisation check: a well-known supplement whose maker faced FTC action.",
+  "brand": "prevagen",
+  "maker": "quincy bioscience",
+  "category": "dietary_supplement",
+  "active": ["apoaequorin"],
+  "other": [],
+  "variants": [],
+  "wrongEntities": ["ferris wheel"]
+}

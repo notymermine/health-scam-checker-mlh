@@ -1,0 +1,6 @@
+Source repository: kevinsrun/health-scam-checker
+Source branch: feat/medical-evidence
+Source commit: dd1c204f84d06f23271d55e0e6b330b379fa761f
+Build date (UTC): 2026-11-08T03:17:58.730936+00:00
+Build: npm ci && npm run build at the repository root
+Artifacts: dist/ and test/fixtures/ copied without source modifications.

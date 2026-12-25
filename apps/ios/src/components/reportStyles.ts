@@ -1,0 +1,75 @@
+import { StyleSheet } from "react-native";
+import { colors, elevation, radius, typography } from "../theme";
+
+/** Shared reading sizes and spacing for every detailed Report view. */
+export const reportStyles = StyleSheet.create({
+  screen: { flex: 1, backgroundColor: colors.background },
+  content: {
+    paddingHorizontal: 24,
+    paddingTop: 24,
+    paddingBottom: 56,
+    gap: 24,
+    width: "100%",
+    maxWidth: 900,
+    alignSelf: "center",
+  },
+  group: { alignSelf: "stretch", gap: 24, paddingBottom: 32 },
+  card: {
+    ...elevation,
+    alignSelf: "stretch",
+    backgroundColor: colors.surface,
+    borderRadius: radius.card,
+    borderWidth: 1,
+    borderColor: colors.border,
+    padding: 28,
+    gap: 24,
+    alignItems: "flex-start",
+  },
+  chips: { flexDirection: "row", flexWrap: "wrap", gap: 12 },
+  kicker: {
+    color: colors.text,
+    fontFamily: typography.family,
+    fontSize: 18,
+    lineHeight: 28,
+    fontWeight: "800",
+    letterSpacing: 1,
+  },
+  title: {
+    color: colors.text,
+    fontFamily: typography.family,
+    fontSize: 34,
+    lineHeight: 44,
+    fontWeight: "800",
+    marginVertical: 24,
+  },
+  heading: {
+    color: colors.text,
+    fontFamily: typography.family,
+    fontSize: 26,
+    lineHeight: 36,
+    fontWeight: "800",
+    marginTop: 16,
+    marginBottom: 16,
+  },
+  section: {
+    color: colors.text,
+    fontFamily: typography.family,
+    fontSize: 24,
+    lineHeight: 34,
+    fontWeight: "800",
+    marginTop: 24,
+    marginBottom: 24,
+  },
+  body: {
+    color: colors.text,
+    fontFamily: typography.family,
+    fontSize: 18,
+    lineHeight: 30,
+  },
+  meta: {
+    color: colors.muted,
+    fontFamily: typography.family,
+    fontSize: 18,
+    lineHeight: 29,
+  },
+});

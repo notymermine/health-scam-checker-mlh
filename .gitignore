@@ -1,0 +1,18 @@
+# Node.js
+node_modules/
+dist/
+work/
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.log
+
+# OS & Environment
+.DS_Store
+Thumbs.db

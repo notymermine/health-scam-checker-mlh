@@ -1,0 +1,53 @@
+:root { color-scheme: light; font-family: system-ui, sans-serif; }
+.auth-panel { max-width: 840px; margin: 1.5rem auto 0; box-sizing: border-box; }
+.auth-panel p { margin: 0.4rem 0; color: #5a6472; }
+.auth-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1rem; }
+.auth-button { display: inline-block; border: 1px solid #a8b2c1; background: #fff; border-radius: 6px; padding: 0.7rem 1rem; font-weight: 600; text-decoration: none; color: #1c2330; }
+.auth-facebook { background: #0866ff; border-color: #0866ff; color: #fff; }
+.auth-button:focus-visible, .auth-panel button:focus-visible { outline: 3px solid #9a6700; outline-offset: 3px; }
+@media (max-width: 880px) { .auth-panel { margin: 1rem; } }
+body { margin: 0; background: #f6f7f9; color: #1c2330; }
+.app { max-width: 880px; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+h1 { margin-bottom: 0.25rem; }
+.tagline { color: #5a6472; margin-top: 0; }
+section { background: #fff; border: 1px solid #e2e6ec; border-radius: 10px; padding: 1rem 1.25rem; margin-top: 1.25rem; }
+section.disabled { opacity: 0.75; }
+h2 { font-size: 1.05rem; margin: 0 0 0.5rem; }
+h3 { font-size: 0.98rem; margin: 0; }
+.section-head { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap; }
+.consent ul { padding-left: 1.2rem; }
+.consent-check { display: block; margin-top: 0.75rem; font-weight: 600; }
+.gated { color: #5a6472; font-style: italic; }
+.badge { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; border-radius: 999px; padding: 0.18rem 0.6rem; max-width: 100%; overflow-wrap: anywhere; text-align: center; }
+.badge-mock { background: #fff3cd; color: #7a5b00; border: 1px solid #e0c565; }
+.badge-live { background: #fde2e2; color: #8d1f1f; border: 1px solid #e5a3a3; }
+.badge-recorded { background: #e2ecfd; color: #1c4a8d; border: 1px solid #a9c3e8; }
+.badge-synthetic { background: #e6f4ea; color: #1e6b34; border: 1px solid #a9d5b8; }
+.badge-disabled { background: #eceff3; color: #5a6472; border: 1px solid #c8cfd8; }
+.badge-offline { background: #eceff3; color: #5a6472; border: 1px solid #c8cfd8; }
+.finding { border: 1px solid #e2e6ec; border-left-width: 5px; border-radius: 8px; padding: 0.75rem 1rem; margin-top: 1rem; }
+.finding-verified { border-left-color: #2e7d46; }
+.finding-concern { border-left-color: #b3261e; }
+.finding-not_verified, .finding-insufficient_evidence { border-left-color: #9a6700; }
+.finding-not_applicable { border-left-color: #5a6472; }
+.status { font-weight: 700; text-transform: uppercase; font-size: 0.8rem; margin: 0.5rem 0 0.25rem; }
+.status-verified { color: #2e7d46; }
+.status-concern { color: #b3261e; }
+.status-not_verified, .status-insufficient_evidence { color: #9a6700; }
+.claim { background: #f0f3f8; border-radius: 8px; padding: 0.75rem 1rem; margin: 0.75rem 0; }
+.claim footer { color: #5a6472; font-size: 0.82rem; margin-top: 0.35rem; }
+details { margin-top: 0.5rem; }
+summary { cursor: pointer; font-weight: 600; }
+blockquote { margin: 0.35rem 0; padding-left: 0.75rem; border-left: 3px solid #c8cfd8; color: #3a4353; }
+time { display: block; color: #8a93a2; font-size: 0.78rem; }
+.error { color: #b3261e; font-weight: 600; }
+.scan-foot { color: #8a93a2; font-size: 0.8rem; margin-top: 1rem; }
+.review-send textarea { width: 100%; box-sizing: border-box; font: inherit; border: 1px solid #c8cfd8; border-radius: 6px; padding: 0.5rem; }
+.review-claim { margin-top: 0.75rem; }
+.identifier-warning { background: #fff3cd; border: 1px solid #e0c565; border-radius: 6px; color: #7a5b00; padding: 0.5rem 0.75rem; font-size: 0.9rem; }
+.review-actions { margin-top: 1rem; display: flex; gap: 0.75rem; align-items: center; }
+button.link { background: none; border: none; color: #1c4a8d; text-decoration: underline; cursor: pointer; font: inherit; padding: 0; }
+.identifier-flag { color: #9a6700; font-weight: 600; }
+.identifier-alert { background: #fde2e2; border: 1px solid #e5a3a3; border-radius: 6px; color: #8d1f1f; padding: 0.5rem 0.75rem; font-size: 0.9rem; font-weight: 600; }
+.identifier-alert-text { color: #8d1f1f; font-size: 0.85rem; font-weight: 600; }
+

@@ -1,0 +1,72 @@
+MODULE 1: Too Good to Be True?
+Before You Believe the Big Promise
+
+You are scrolling through your feed when an ad catches your attention: “More energy. Better sleep. A complete health transformation in seven days.” There is a smiling customer, someone in a white coat, and a timer counting down to the end of a sale. It looks convincing. But what has the ad actually shown you?
+
+Health advertising often mixes information with persuasion. A personal success story can feel powerful, but it cannot tell you whether the product caused the improvement. The person might have changed other habits, improved naturally, or had an experience that most customers will not share. Even a sincere testimonial is not a clinical trial.
+
+Watch for promises that leave no room for uncertainty: “instant,” “guaranteed,” or “works for everyone.” Be especially curious when one product supposedly treats many unrelated conditions. A white coat, impressive title, or large following also cannot substitute for evidence. Relevant qualifications and financial connections deserve a closer look.
+
+None of these warning signs, by itself, proves that a product is fraudulent. They tell you to pause before trusting the claim. Ask: What exactly is being promised? What evidence supports it? Can I check that evidence somewhere other than the seller’s page?
+
+In this module, you will spot exaggerated promises, recognize pressure tactics, separate testimonials from research, and investigate supposed experts. Your goal is to replace an automatic reaction with a useful question: “What would I need to know before believing this?”
+
+============================================================
+
+MODULE 2: Trace the Claim
+Every Claim Has a Starting Point
+
+“Scientists discover a snack that boosts memory.” You see the headline, then a video repeating it, then an ad selling a supplement with a similar ingredient. Somewhere along the way, “might help” becomes “proven to work.” How do you find out what the research actually says?
+
+Start by tracing the claim backward. A social post may link to a news article, which links to a university announcement, which names a research paper. The original paper is where researchers describe what they did and what they found. Finding it helps you compare the advertised promise with the actual evidence.
+
+Next, ask three questions: Who was studied? What was measured? How was the study designed? A result in mice does not establish the same benefit in humans. A change in a short memory test does not prove prevention of dementia. And people who use a product may differ from people who do not, so an observed connection is not necessarily caused by the product.
+
+A well-designed randomized trial uses chance to assign people to groups, helping researchers make a fair comparison. Reviews can bring several studies together, but their conclusions still depend on the quality of the underlying research. A scientific citation is an invitation to investigate, not a stamp of certainty.
+
+In this module, you will follow evidence trails, compare headlines with findings, and examine study limitations. Then you will practice writing a conclusion that says what the evidence supports—and leaves room for what remains unknown.
+
+============================================================
+
+MODULE 3: Regulated vs. Unregulated
+What Does That FDA Badge Really Mean?
+
+Imagine two products on a store shelf. One says “FDA approved.” Another says “Made in an FDA-registered facility.” The phrases look similar, but they do not mean the same thing. Understanding the difference starts with identifying what kind of product you are looking at.
+
+In the United States, the Food and Drug Administration oversees drugs, dietary supplements, and medical devices under different rules. Approval means the FDA has reviewed a product under the applicable approval pathway. It does not mean the product has no risks or is appropriate for every person.
+
+For certain medical devices, you may see “cleared.” A common clearance pathway assesses whether a device is substantially equivalent to a legally marketed device. The exact device and intended use matter. Registration, meanwhile, is not product approval or government endorsement. A registered facility does not turn the supplements it makes into FDA-approved products.
+
+Dietary supplements generally do not need FDA approval before they are marketed. That does not make them completely unregulated: companies still have legal responsibilities for safety, manufacturing, and labeling, and FDA enforcement can apply. Drugs follow different pathways; some OTC medicines can be marketed under applicable monograph requirements without an individually approved application.
+
+In this module, you will decode regulatory language and compare product categories. You will also learn why a statement about supporting normal body function differs from a promise to cure a disease. The useful question is: “What does this specific regulatory status establish—and what does it leave unanswered?”
+
+============================================================
+
+MODULE 4: How to Read a Medicine Label
+The Most Useful Part of the Package
+
+You are comparing two cold medicines. Their brand names are different, and one promises daytime relief while the other is designed for nighttime use. Does that mean they contain different medicines? The answer is on the label, not necessarily on the front of the box.
+
+An OTC medicine’s Drug Facts panel organizes important information into familiar sections. Active ingredients identify the substances responsible for the intended effect, along with their amounts. Uses explain what symptoms or conditions the product is intended to address. Warnings describe precautions, possible interactions, and situations that call for professional advice. Directions explain how to use the product.
+
+These sections work together. A strength such as “100 milligrams per tablet” tells you what one tablet contains; it is not, by itself, an instruction about how much you should take. Milligrams measure mass, while milliliters measure liquid volume. Different concentrations can contain different amounts of an ingredient in the same volume.
+
+Compare every active ingredient when looking at multiple products. Different brands can contain the same substance, creating accidental overlap. Inactive ingredients can also matter, especially for allergies. Supplements use a Supplement Facts panel instead, and some blends do not disclose each ingredient’s individual amount.
+
+In this module, you will explore labels, distinguish ingredients from directions, and locate warnings. You will practice noticing missing information and deciding what to ask a pharmacist. You do not need to memorize every medicine. Start by knowing where to look and when to ask for help.
+
+============================================================
+
+MODULE 5: Over-the-Counter vs. Prescription
+Knowing When to Ask Is a Health Skill
+
+A medicine is available on a pharmacy shelf without a prescription. Another sits behind the counter and requires a prescriber’s authorization. It is tempting to assume that the first is harmless and the second is simply stronger. The real distinction is more useful than that.
+
+Over-the-counter medicines are available without a prescription for use under their labeled conditions. They still have directions, warnings, and possible interactions. Some medicines require professional supervision because choosing or using them safely may involve a diagnosis, monitoring, or a careful review of other medicines and health conditions. Classification can also depend on the exact formulation and country.
+
+Symptoms do not always reveal their cause. Two people can have similar symptoms for different reasons, and temporary relief does not necessarily mean the underlying problem has been treated. That is why a friend’s leftover prescription or an online product recommendation is not a substitute for appropriate assessment.
+
+Different questions call for different help. A pharmacist can clarify labels, ingredient overlap, and medicine interactions. A clinician can assess persistent, worsening, or concerning symptoms. Severe trouble breathing or sudden tongue swelling with breathing difficulty calls for immediate emergency help—911 in the United States—rather than more online research.
+
+In this module, you will learn why supervision matters and practice preparing useful questions. Bring exact product names, a medication and supplement list, known allergies, and a symptom timeline when relevant. Your final challenge will combine everything you have learned: examine the claim, check the evidence, understand the label, and choose a sensible next step.

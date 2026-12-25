@@ -1,0 +1,31 @@
+{
+  "provenance": "synthetic_test",
+  "createdAt": "2026-11-08T02:03:30.363535Z",
+  "note": "Hash-binding of pre-existing handcrafted API-shape test fixtures; creation time describes this manifest, not a live retrieval.",
+  "fixtures": {
+    "search.json": {
+      "provenance": "synthetic_test",
+      "source": "pubmed",
+      "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi",
+      "sha256": "95413138f9ce853660bf35566c8c3231447a1e2c5fab79f00feb144fe827fd63"
+    },
+    "summary.json": {
+      "provenance": "synthetic_test",
+      "source": "pubmed",
+      "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi",
+      "sha256": "bf5e0088ee9d1386f68a178713f59324418a7cb11585ec990a2687f551e26b7d"
+    },
+    "pubmed.xml": {
+      "provenance": "synthetic_test",
+      "source": "pubmed",
+      "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi",
+      "sha256": "0c9ea4f2dce8343f76450ebc1abfe0eaf5dd6140000658ae77369331444bd749"
+    },
+    "trials.json": {
+      "provenance": "synthetic_test",
+      "source": "clinicaltrials",
+      "sourceUrl": "https://clinicaltrials.gov/api/v2/studies",
+      "sha256": "8544ced8f7f2a6798f855d01b512e758ae6cf94c568486822e063df725161130"
+    }
+  }
+}

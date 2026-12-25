@@ -1,0 +1,20 @@
+{
+  "name": "health-scam-checker",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && npm run build:learning",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "prebuild": "node scripts/clean-medical-build.mjs",
+    "build:deployed-medical": "npm run build && node scripts/sync-medical-build.mjs",
+    "build:learning": "node scripts/build-learning.mjs",
+    "test:learning": "npm --prefix apps/learning test && node --test test/learning-build.test.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.3"
+  }
+}

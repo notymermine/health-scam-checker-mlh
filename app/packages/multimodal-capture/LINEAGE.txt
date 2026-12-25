@@ -1,0 +1,5 @@
+Source repository: kevinsrun/health-scam-checker
+Source branch: feat/multimodal-capture
+Source commit: 08fabf537e1594b18a6f5dc034c0d3f5dc9aa0f9
+Vendored unchanged: src/, package.json, README.md, .gitignore.
+Package tests/demo/build outputs are not part of this source-only app dependency.

@@ -1,0 +1,11 @@
+{
+  "image": "Screenshot 2026-11-07 at 21.50.38.png",
+  "note": "Facts a manual search found (3 web searches + 1 page fetch, 2026-11-08). The agent must find all of them with citations.",
+  "brand": "ferris wheel",
+  "maker": "fw wellness",
+  "category": "dietary_supplement",
+  "active": ["kanna", "caffeine", "arginine", "beta-alanine", "theanine", "piperine", "choline", "vitamin a", "vitamin c", "b1", "b2", "b12"],
+  "other": ["microcrystalline cellulose", "flavor", "silicon dioxide", "magnesium stearate", "sodium starch glycolate", "colorant"],
+  "variants": ["blue razz", "pink stardust", "juicy apple", "citrus twist"],
+  "wrongEntities": ["treehouse foods", "tree house foods", "amusement", "carnival", "nicotine"]
+}

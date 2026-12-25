@@ -1,0 +1,4065 @@
+{
+  "title": "Healthwise Academy — Questions and Answers",
+  "schema_version": "1.1",
+  "total_lessons": 25,
+  "total_questions": 125,
+  "notes": "Fictional teaching cases; not real product or trial records. Answer indices are zero-based. For match/sort, each answer index is the category assigned to the corresponding option. For build/trail, indices specify an ordered selection and may omit distractors. For flags, compare sets, not sequence. A cautious phrase does not establish effectiveness or personal safety. Source references support the educational principles, not the invented products or studies.",
+  "worlds": [
+    {
+      "id": 1,
+      "title": "Too Good to Be True?",
+      "lessons": [
+        {
+          "id": "1.1",
+          "title": "The Miracle Cure Trap",
+          "questions": [
+            {
+              "id": "1.1.1",
+              "type": "swipe",
+              "prompt": "Assess the wording shown. This is not a decision about whether to use the product.",
+              "scenario": "“GlucoGlow cures diabetes in just 7 days. Guaranteed!”",
+              "options": [
+                "Overstated or misleading wording",
+                "Wording acknowledges limits",
+                "Not enough detail to assess the wording"
+              ],
+              "correct_answer_indices": [
+                0
+              ],
+              "explanation": "A guaranteed rapid cure is an extraordinary promise. An advertisement is not clinical evidence. Do not replace prescribed treatment based on it.",
+              "correct_answers": [
+                "Overstated or misleading wording"
+              ],
+              "source_ids": [
+                "health_information",
+                "health_ads"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "1.1.2",
+              "type": "choice",
+              "prompt": "Which statement is more carefully framed?",
+              "scenario": null,
+              "options": [
+                "It works because it is natural.",
+                "A small study suggests a possible benefit; larger trials are needed.",
+                "This tea cures every disease."
+              ],
+              "correct_answer_indices": [
+                1
+              ],
+              "explanation": "The second statement names the uncertainty. Careful wording alone still does not establish that a product works.",
+              "correct_answers": [
+                "A small study suggests a possible benefit; larger trials are needed."
+              ],
+              "source_ids": [
+                "health_information",
+                "health_ads"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "1.1.3",
+              "type": "flags",
+              "prompt": "Select BOTH claims that overpromise.",
+              "scenario": null,
+              "options": [
+                "100% effective for everyone",
+                "Results varied among participants",
+                "One capsule treats 30 diseases",
+                "Trial methods available"
+              ],
+              "correct_answer_indices": [
+                0,
+                2
+              ],
+              "explanation": "Universal success and many unrelated cures are warning signs. A methods link is useful, but the study still needs review.",
+              "correct_answers": [
+                "100% effective for everyone",
+                "One capsule treats 30 diseases"
+              ],
+              "source_ids": [
+                "health_information",
+                "health_ads"
+              ],
+              "answer_mode": "multiple_selection"
+            },
+            {
+              "id": "1.1.4",
+              "type": "choice",
+              "prompt": "A product has a money-back guarantee. What does this establish?",
+              "scenario": null,
+              "options": [
+                "That it cures disease",
+                "That the FDA approved it",
+                "A refund promise, not medical effectiveness"
+              ],
+              "correct_answer_indices": [
+                2
+              ],
+              "explanation": "A refund policy is a sales term. It does not test the product’s health effects.",
+              "correct_answers": [
+                "A refund promise, not medical effectiveness"
+              ],
+              "source_ids": [
+                "health_information",
+                "health_ads"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "1.1.5",
+              "type": "choice",
+              "prompt": "Field test: a friend sends a miracle-cure ad. What is the best next step?",
+              "scenario": null,
+              "options": [
+                "Ask for credible evidence and discuss treatment changes with a clinician",
+                "Share it immediately",
+                "Assume every ingredient is fraudulent"
+              ],
+              "correct_answer_indices": [
+                0
+              ],
+              "explanation": "Pause, look for evidence, and avoid changing treatment based on an ad. Suspicious marketing is a reason to investigate, not proof of fraud.",
+              "correct_answers": [
+                "Ask for credible evidence and discuss treatment changes with a clinician"
+              ],
+              "source_ids": [
+                "health_information",
+                "health_ads"
+              ],
+              "answer_mode": "single_selection"
+            }
+          ]
+        },
+        {
+          "id": "1.2",
+          "title": "Words That Should Make You Pause",
+          "questions": [
+            {
+              "id": "1.2.1",
+              "type": "flags",
+              "prompt": "Tap the TWO pressure tactics in this fictional ad.",
+              "scenario": null,
+              "options": [
+                "Ingredients listed below",
+                "Secret cure doctors hide",
+                "Buy in 10 minutes or lose your chance",
+                "Contains 30 capsules"
+              ],
+              "correct_answer_indices": [
+                1,
+                2
+              ],
+              "explanation": "Secrecy and countdown pressure can distract you from checking evidence. A package count is simply descriptive.",
+              "correct_answers": [
+                "Secret cure doctors hide",
+                "Buy in 10 minutes or lose your chance"
+              ],
+              "source_ids": [
+                "health_information",
+                "health_ads"
+              ],
+              "answer_mode": "multiple_selection"
+            },
+            {
+              "id": "1.2.2",
+              "type": "swipe",
+              "prompt": "Assess the wording shown. This is not a decision about whether to use the product.",
+              "scenario": "“Doctors don’t want you to discover this instant cure.”",
+              "options": [
+                "Wording acknowledges limits",
+                "Overstated or misleading wording",
+                "Not enough detail to assess the wording"
+              ],
+              "correct_answer_indices": [
+                1
+              ],
+              "explanation": "A conspiracy story plus an instant cure substitutes emotional pressure for evidence.",
+              "correct_answers": [
+                "Overstated or misleading wording"
+              ],
+              "source_ids": [
+                "health_information",
+                "health_ads"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "1.2.3",
+              "type": "match",
+              "prompt": "Match the phrase to its tactic.",
+              "scenario": null,
+              "options": [
+                "“Only 3 left!” even though stock is not limited",
+                "The cure they are hiding",
+                "Works for absolutely everyone"
+              ],
+              "correct_answer_indices": [
+                1,
+                2,
+                0
+              ],
+              "explanation": "The false stock claim creates artificial urgency. Secrecy and universal promises are other reasons to examine the evidence; a genuine stock limit alone does not prove deception.",
+              "categories": [
+                "Absolute promise",
+                "Artificial urgency",
+                "Conspiracy framing"
+              ],
+              "correct_matches": [
+                {
+                  "option": "“Only 3 left!” even though stock is not limited",
+                  "category": "Artificial urgency"
+                },
+                {
+                  "option": "The cure they are hiding",
+                  "category": "Conspiracy framing"
+                },
+                {
+                  "option": "Works for absolutely everyone",
+                  "category": "Absolute promise"
+                }
+              ],
+              "source_ids": [
+                "health_information",
+                "health_ads"
+              ],
+              "answer_mode": "category_assignment"
+            },
+            {
+              "id": "1.2.4",
+              "type": "choice",
+              "prompt": "Does the word “breakthrough” prove an ad is fraudulent?",
+              "scenario": null,
+              "options": [
+                "No; evaluate the actual claim and supporting evidence",
+                "No, it proves innovation",
+                "Yes, always"
+              ],
+              "correct_answer_indices": [
+                0
+              ],
+              "explanation": "A word alone cannot establish fraud or effectiveness. Look at the full claim and evidence.",
+              "correct_answers": [
+                "No; evaluate the actual claim and supporting evidence"
+              ],
+              "source_ids": [
+                "health_information",
+                "health_ads"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "1.2.5",
+              "type": "choice",
+              "prompt": "Field test: a countdown resets whenever you reload a health ad. What should you do?",
+              "scenario": null,
+              "options": [
+                "Pause and independently examine the product’s evidence",
+                "Trust the countdown as scientific proof",
+                "Buy before it expires"
+              ],
+              "correct_answer_indices": [
+                0
+              ],
+              "explanation": "A resetting countdown is a pressure cue. It does not tell you whether a product is safe or effective.",
+              "correct_answers": [
+                "Pause and independently examine the product’s evidence"
+              ],
+              "source_ids": [
+                "health_information",
+                "health_ads"
+              ],
+              "answer_mode": "single_selection"
+            }
+          ]
+        },
+        {
+          "id": "1.3",
+          "title": "Testimonials Aren’t Clinical Trials",
+          "questions": [
+            {
+              "id": "1.3.1",
+              "type": "sort",
+              "prompt": "Sort these evidence descriptions.",
+              "scenario": null,
+              "options": [
+                "“My energy doubled!”",
+                "Participants randomly assigned to product or placebo",
+                "Before-and-after selfie",
+                "Published analysis of treatment and comparison groups"
+              ],
+              "correct_answer_indices": [
+                1,
+                0,
+                1,
+                0
+              ],
+              "explanation": "Personal stories lack a controlled comparison. Study evidence is more informative only when its design and reporting are sound.",
+              "categories": [
+                "Study evidence",
+                "Testimonial"
+              ],
+              "correct_matches": [
+                {
+                  "option": "“My energy doubled!”",
+                  "category": "Testimonial"
+                },
+                {
+                  "option": "Participants randomly assigned to product or placebo",
+                  "category": "Study evidence"
+                },
+                {
+                  "option": "Before-and-after selfie",
+                  "category": "Testimonial"
+                },
+                {
+                  "option": "Published analysis of treatment and comparison groups",
+                  "category": "Study evidence"
+                }
+              ],
+              "source_ids": [
+                "health_information",
+                "health_ads"
+              ],
+              "answer_mode": "category_assignment"
+            },
+            {
+              "id": "1.3.2",
+              "type": "choice",
+              "prompt": "Why can a before-and-after photo mislead?",
+              "scenario": null,
+              "options": [
+                "Lighting, timing, and other changes can affect the appearance",
+                "All photos are fake",
+                "Photos prove causation"
+              ],
+              "correct_answer_indices": [
+                0
+              ],
+              "explanation": "Even an authentic photo cannot isolate the product’s effect from other explanations.",
+              "correct_answers": [
+                "Lighting, timing, and other changes can affect the appearance"
+              ],
+              "source_ids": [
+                "health_information",
+                "health_ads"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "1.3.3",
+              "type": "swipe",
+              "prompt": "Assess the wording shown. This is not a decision about whether to use the product.",
+              "scenario": "“It helped my neighbor, so it will cure you too.”",
+              "options": [
+                "Overstated or misleading wording",
+                "Not enough detail to assess the wording",
+                "Wording acknowledges limits"
+              ],
+              "correct_answer_indices": [
+                0
+              ],
+              "explanation": "One person’s experience cannot establish a reliable effect for other people.",
+              "correct_answers": [
+                "Overstated or misleading wording"
+              ],
+              "source_ids": [
+                "health_information",
+                "health_ads"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "1.3.4",
+              "type": "choice",
+              "prompt": "A testimonial says “results not typical.” What is still needed?",
+              "scenario": null,
+              "options": [
+                "Scientific support for the advertised health claim",
+                "Nothing else",
+                "More enthusiastic music"
+              ],
+              "correct_answer_indices": [
+                0
+              ],
+              "explanation": "A disclaimer does not replace evidence supporting what the ad implies about the product.",
+              "correct_answers": [
+                "Scientific support for the advertised health claim"
+              ],
+              "source_ids": [
+                "health_information",
+                "health_ads"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "1.3.5",
+              "type": "choice",
+              "prompt": "Field test: 500 positive reviews, but no study is linked. Is effectiveness established?",
+              "scenario": null,
+              "options": [
+                "Not enough information",
+                "Yes, 500 is enough",
+                "No product with reviews can work"
+              ],
+              "correct_answer_indices": [
+                0
+              ],
+              "explanation": "Reviews can reflect selection bias and many other influences. Ask for evidence directly testing the claimed benefit.",
+              "correct_answers": [
+                "Not enough information"
+              ],
+              "source_ids": [
+                "health_information",
+                "health_ads"
+              ],
+              "answer_mode": "single_selection"
+            }
+          ]
+        },
+        {
+          "id": "1.4",
+          "title": "Fake Experts and Borrowed Authority",
+          "questions": [
+            {
+              "id": "1.4.1",
+              "type": "flags",
+              "prompt": "Investigate “Dr. Nova” in this simulated influencer profile. Select TWO reasons to investigate.",
+              "scenario": null,
+              "options": [
+                "Clearly dated content",
+                "A link to the cited study",
+                "No verifiable licensing or qualifications",
+                "Paid partnership hidden in tiny print"
+              ],
+              "correct_answer_indices": [
+                2,
+                3
+              ],
+              "explanation": "Unverifiable qualifications and obscured financial ties weaken your ability to judge the endorsement. Neither proves the product is ineffective.",
+              "correct_answers": [
+                "No verifiable licensing or qualifications",
+                "Paid partnership hidden in tiny print"
+              ],
+              "source_ids": [
+                "health_information",
+                "health_ads"
+              ],
+              "answer_mode": "multiple_selection"
+            },
+            {
+              "id": "1.4.2",
+              "type": "choice",
+              "prompt": "Which is the best credential check?",
+              "scenario": null,
+              "options": [
+                "Count followers",
+                "Check the relevant official licensing board",
+                "Look for an expensive lab coat"
+              ],
+              "correct_answer_indices": [
+                1
+              ],
+              "explanation": "An official licensing record can help check a claimed clinical license. A directory alone does not confirm current licensure, and a record does not prove that the person in an ad is its owner.",
+              "correct_answers": [
+                "Check the relevant official licensing board"
+              ],
+              "source_ids": [
+                "health_information",
+                "health_ads"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "1.4.3",
+              "type": "match",
+              "prompt": "Match the cue with what it tells you.",
+              "scenario": null,
+              "options": [
+                "White coat",
+                "Paid partnership",
+                "Relevant verified qualification"
+              ],
+              "correct_answer_indices": [
+                1,
+                0,
+                2
+              ],
+              "explanation": "No single cue substitutes for evidence. Even a real expert must support specific health claims.",
+              "categories": [
+                "Potential financial conflict",
+                "Appearance only",
+                "Relevant expertise, not proof"
+              ],
+              "correct_matches": [
+                {
+                  "option": "White coat",
+                  "category": "Appearance only"
+                },
+                {
+                  "option": "Paid partnership",
+                  "category": "Potential financial conflict"
+                },
+                {
+                  "option": "Relevant verified qualification",
+                  "category": "Relevant expertise, not proof"
+                }
+              ],
+              "source_ids": [
+                "health_information",
+                "health_ads"
+              ],
+              "answer_mode": "category_assignment"
+            },
+            {
+              "id": "1.4.4",
+              "type": "swipe",
+              "prompt": "Assess the wording shown. This is not a decision about whether to use the product.",
+              "scenario": "“A famous actor recommends this capsule, so its benefits are proven.”",
+              "options": [
+                "Wording acknowledges limits",
+                "Not enough detail to assess the wording",
+                "Overstated or misleading wording"
+              ],
+              "correct_answer_indices": [
+                2
+              ],
+              "explanation": "Popularity and authority cues do not test a health claim.",
+              "correct_answers": [
+                "Overstated or misleading wording"
+              ],
+              "source_ids": [
+                "health_information",
+                "health_ads"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "1.4.5",
+              "type": "choice",
+              "prompt": "Field test: a real physician promotes a product they sell. Best conclusion?",
+              "scenario": null,
+              "options": [
+                "The product must be a scam",
+                "Check the disclosed financial interest and independent evidence",
+                "The product must work"
+              ],
+              "correct_answer_indices": [
+                1
+              ],
+              "explanation": "A conflict is relevant context, not automatic disproof. Examine whether the evidence supports this specific claim.",
+              "correct_answers": [
+                "Check the disclosed financial interest and independent evidence"
+              ],
+              "source_ids": [
+                "health_information",
+                "health_ads"
+              ],
+              "answer_mode": "single_selection"
+            }
+          ]
+        },
+        {
+          "id": "1.5",
+          "title": "The Scam Detector",
+          "questions": [
+            {
+              "id": "1.5.1",
+              "type": "flags",
+              "prompt": "BrightLife’s fictional ad: select ALL warning signs.",
+              "scenario": "Fictional BrightLife promotion: “Cures arthritis overnight.” Its only support is a customer story and a spokesperson in a white coat whose qualifications cannot be verified. An ingredient panel is also shown.",
+              "options": [
+                "Cures arthritis overnight",
+                "A customer’s story is the only evidence",
+                "Full ingredients panel shown",
+                "Expert identity cannot be verified"
+              ],
+              "correct_answer_indices": [
+                0,
+                1,
+                3
+              ],
+              "explanation": "The claim, evidence gap, and authority gap all need investigation. An ingredients panel does not resolve those problems.",
+              "correct_answers": [
+                "Cures arthritis overnight",
+                "A customer’s story is the only evidence",
+                "Expert identity cannot be verified"
+              ],
+              "source_ids": [
+                "health_information",
+                "health_ads"
+              ],
+              "answer_mode": "multiple_selection"
+            },
+            {
+              "id": "1.5.2",
+              "type": "sort",
+              "prompt": "Sort the next actions.",
+              "scenario": null,
+              "options": [
+                "Check independent research",
+                "Stop prescribed treatment because of the ad",
+                "Verify the spokesperson’s credentials",
+                "Buy before the timer ends"
+              ],
+              "correct_answer_indices": [
+                1,
+                0,
+                1,
+                0
+              ],
+              "explanation": "Investigate independently and discuss treatment changes with a professional. Urgency is not evidence.",
+              "categories": [
+                "Risky shortcut",
+                "Useful investigation"
+              ],
+              "correct_matches": [
+                {
+                  "option": "Check independent research",
+                  "category": "Useful investigation"
+                },
+                {
+                  "option": "Stop prescribed treatment because of the ad",
+                  "category": "Risky shortcut"
+                },
+                {
+                  "option": "Verify the spokesperson’s credentials",
+                  "category": "Useful investigation"
+                },
+                {
+                  "option": "Buy before the timer ends",
+                  "category": "Risky shortcut"
+                }
+              ],
+              "source_ids": [
+                "health_information",
+                "health_ads"
+              ],
+              "answer_mode": "category_assignment"
+            },
+            {
+              "id": "1.5.3",
+              "type": "swipe",
+              "prompt": "Assess the wording shown. This is not a decision about whether to use the product.",
+              "scenario": "“Limited early research suggests a possible effect, but long-term safety is unknown.”",
+              "options": [
+                "Wording acknowledges limits",
+                "Overstated or misleading wording",
+                "Not enough detail to assess the wording"
+              ],
+              "correct_answer_indices": [
+                0
+              ],
+              "explanation": "This wording acknowledges limits. You would still need to check whether the underlying evidence supports it.",
+              "correct_answers": [
+                "Wording acknowledges limits"
+              ],
+              "source_ids": [
+                "health_information",
+                "health_ads"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "1.5.4",
+              "type": "build",
+              "prompt": "Build a responsible response to an unverified cure claim.",
+              "scenario": null,
+              "options": [
+                "I need",
+                "independent evidence",
+                "This is definitely fake.",
+                "before buying."
+              ],
+              "correct_answer_indices": [
+                0,
+                1,
+                3
+              ],
+              "explanation": "You can withhold trust without declaring fraud. Ask for evidence that directly addresses the claim.",
+              "correct_answers": [
+                "I need",
+                "independent evidence",
+                "before buying."
+              ],
+              "ordered": true,
+              "assembled_answer": "I need independent evidence before buying.",
+              "source_ids": [
+                "health_information",
+                "health_ads"
+              ],
+              "answer_mode": "ordered_selection"
+            },
+            {
+              "id": "1.5.5",
+              "type": "choice",
+              "prompt": "Field test: BrightLife provides testimonials and a lab coat photo, but no trials. Your verdict?",
+              "scenario": null,
+              "options": [
+                "Proven effective",
+                "Not enough evidence to trust the cure claim",
+                "Proven harmless"
+              ],
+              "correct_answer_indices": [
+                1
+              ],
+              "explanation": "The claim is unsupported by the material provided. That is a sound conclusion without inventing a legal finding or safety assurance.",
+              "correct_answers": [
+                "Not enough evidence to trust the cure claim"
+              ],
+              "source_ids": [
+                "health_information",
+                "health_ads"
+              ],
+              "answer_mode": "single_selection"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Trace the Claim",
+      "lessons": [
+        {
+          "id": "2.1",
+          "title": "Who Said That?",
+          "questions": [
+            {
+              "id": "2.1.1",
+              "type": "sort",
+              "prompt": "Sort the sources by their role.",
+              "scenario": null,
+              "options": [
+                "Paper reporting a new trial",
+                "News article discussing that trial",
+                "Influencer summarizing the news",
+                "Researchers’ original methods and results"
+              ],
+              "correct_answer_indices": [
+                0,
+                1,
+                1,
+                0
+              ],
+              "explanation": "A report of the original study is primary research. A summary can be helpful but is another layer of interpretation.",
+              "categories": [
+                "Primary report",
+                "Secondary account"
+              ],
+              "correct_matches": [
+                {
+                  "option": "Paper reporting a new trial",
+                  "category": "Primary report"
+                },
+                {
+                  "option": "News article discussing that trial",
+                  "category": "Secondary account"
+                },
+                {
+                  "option": "Influencer summarizing the news",
+                  "category": "Secondary account"
+                },
+                {
+                  "option": "Researchers’ original methods and results",
+                  "category": "Primary report"
+                }
+              ],
+              "source_ids": [
+                "health_ads"
+              ],
+              "answer_mode": "category_assignment"
+            },
+            {
+              "id": "2.1.2",
+              "type": "choice",
+              "prompt": "Which source is closest to the experiment?",
+              "scenario": null,
+              "options": [
+                "A repost",
+                "The research paper with methods and results",
+                "A headline screenshot"
+              ],
+              "correct_answer_indices": [
+                1
+              ],
+              "explanation": "The paper lets you inspect what was actually done, although it may still have flaws.",
+              "correct_answers": [
+                "The research paper with methods and results"
+              ],
+              "source_ids": [
+                "health_ads"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "2.1.3",
+              "type": "trail",
+              "prompt": "Put this fictional citation trail in the order followed, starting with the post.",
+              "scenario": "A fictional post says a berry supplement sharpens focus. Locate the original report. In this exercise, the post cites a news article; the article cites a university press release; the release cites the original research paper. There are no real links to open.",
+              "options": [
+                "University press release",
+                "News article",
+                "Original research paper",
+                "Viral post"
+              ],
+              "correct_answer_indices": [
+                3,
+                1,
+                0,
+                2
+              ],
+              "explanation": "This is the supplied citation route, not a rule for every article. Reaching the original paper lets you inspect its methods; it does not establish that the claim is correct.",
+              "correct_answers": [
+                "Viral post",
+                "News article",
+                "University press release",
+                "Original research paper"
+              ],
+              "ordered": true,
+              "source_ids": [
+                "health_ads"
+              ],
+              "answer_mode": "ordered_selection"
+            },
+            {
+              "id": "2.1.4",
+              "type": "choice",
+              "prompt": "A paper is the primary source. Is it automatically high quality?",
+              "scenario": null,
+              "options": [
+                "Yes",
+                "No; inspect methods, relevance, and limitations",
+                "Only if it has a long title"
+              ],
+              "correct_answer_indices": [
+                1
+              ],
+              "explanation": "Primary describes where the information originated, not how trustworthy the design is.",
+              "correct_answers": [
+                "No; inspect methods, relevance, and limitations"
+              ],
+              "source_ids": [
+                "health_ads"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "2.1.5",
+              "type": "choice",
+              "prompt": "Field test: a post says “scientists found…” but gives no citation. What should you request?",
+              "scenario": null,
+              "options": [
+                "The original study reference or link",
+                "A discount code",
+                "The poster’s follower count"
+              ],
+              "correct_answer_indices": [
+                0
+              ],
+              "explanation": "A traceable citation enables checking. Without one, you cannot verify what the researchers found.",
+              "correct_answers": [
+                "The original study reference or link"
+              ],
+              "source_ids": [
+                "health_ads"
+              ],
+              "answer_mode": "single_selection"
+            }
+          ]
+        },
+        {
+          "id": "2.2",
+          "title": "The Headline vs. The Study",
+          "questions": [
+            {
+              "id": "2.2.1",
+              "type": "match",
+              "prompt": "Match each fictional result to its careful summary.",
+              "scenario": null,
+              "options": [
+                "Mice improved on a maze task",
+                "In an observational survey, tea drinkers reported better sleep",
+                "Small trial: uncertain benefit"
+              ],
+              "correct_answer_indices": [
+                2,
+                1,
+                0
+              ],
+              "explanation": "Each summary stays within the study’s population, design, and uncertainty.",
+              "categories": [
+                "More evidence is needed",
+                "An association, not proof of cause",
+                "Animal finding; human benefit unknown"
+              ],
+              "correct_matches": [
+                {
+                  "option": "Mice improved on a maze task",
+                  "category": "Animal finding; human benefit unknown"
+                },
+                {
+                  "option": "In an observational survey, tea drinkers reported better sleep",
+                  "category": "An association, not proof of cause"
+                },
+                {
+                  "option": "Small trial: uncertain benefit",
+                  "category": "More evidence is needed"
+                }
+              ],
+              "source_ids": [
+                "health_ads"
+              ],
+              "answer_mode": "category_assignment"
+            },
+            {
+              "id": "2.2.2",
+              "type": "swipe",
+              "prompt": "Assess the wording shown. This is not a decision about whether to use the product.",
+              "scenario": "“Mouse study proves this supplement prevents human dementia.”",
+              "options": [
+                "Overstated or misleading wording",
+                "Not enough detail to assess the wording",
+                "Wording acknowledges limits"
+              ],
+              "correct_answer_indices": [
+                0
+              ],
+              "explanation": "A result in mice does not establish prevention of dementia in humans.",
+              "correct_answers": [
+                "Overstated or misleading wording"
+              ],
+              "source_ids": [
+                "health_ads"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "2.2.3",
+              "type": "flags",
+              "prompt": "Select TWO unjustified leaps from an observational study.",
+              "scenario": "Fictional observational study: researchers recorded snack habits and memory scores without assigning what anyone ate. The groups may differ in other ways.",
+              "options": [
+                "Other differences may explain the link",
+                "Guaranteed to work for all ages",
+                "Associated with improved scores",
+                "Proves the product caused improvement"
+              ],
+              "correct_answer_indices": [
+                1,
+                3
+              ],
+              "explanation": "An observed association does not by itself establish causation or universal benefit.",
+              "correct_answers": [
+                "Guaranteed to work for all ages",
+                "Proves the product caused improvement"
+              ],
+              "source_ids": [
+                "health_ads"
+              ],
+              "answer_mode": "multiple_selection"
+            },
+            {
+              "id": "2.2.4",
+              "type": "build",
+              "prompt": "Rewrite: “Snack cures memory loss!” The study only observed a link.",
+              "scenario": "Fictional observational study: snack eaters had better memory-test scores. The study did not assign diets and cannot by itself establish the cause.",
+              "options": [
+                "definitely caused recovery.",
+                "was associated with",
+                "Eating the snack",
+                "better scores."
+              ],
+              "correct_answer_indices": [
+                2,
+                1,
+                3
+              ],
+              "explanation": "Association language describes the observation without asserting that the snack caused it.",
+              "correct_answers": [
+                "Eating the snack",
+                "was associated with",
+                "better scores."
+              ],
+              "ordered": true,
+              "assembled_answer": "Eating the snack was associated with better scores.",
+              "source_ids": [
+                "health_ads"
+              ],
+              "answer_mode": "ordered_selection"
+            },
+            {
+              "id": "2.2.5",
+              "type": "choice",
+              "prompt": "Field test: a study measures a lab marker, but the ad promises longer life. What is missing?",
+              "scenario": null,
+              "options": [
+                "A larger logo",
+                "Evidence that the product improves the claimed health outcome",
+                "A brighter graph"
+              ],
+              "correct_answer_indices": [
+                1
+              ],
+              "explanation": "A change in a lab marker does not automatically translate to a meaningful health outcome.",
+              "correct_answers": [
+                "Evidence that the product improves the claimed health outcome"
+              ],
+              "source_ids": [
+                "health_ads"
+              ],
+              "answer_mode": "single_selection"
+            }
+          ]
+        },
+        {
+          "id": "2.3",
+          "title": "Follow the Evidence Trail",
+          "questions": [
+            {
+              "id": "2.3.1",
+              "type": "trail",
+              "prompt": "Put this fictional citation trail in the order followed, starting with the post.",
+              "scenario": "MemoryMint is called a “brain breakthrough” in a fictional social post. Follow its citation trail. In this exercise, the post cites a news article; the article cites a university press release; the release cites the original research paper. There are no real links to open.",
+              "options": [
+                "Original research paper",
+                "University press release",
+                "Viral post",
+                "News article"
+              ],
+              "correct_answer_indices": [
+                2,
+                3,
+                1,
+                0
+              ],
+              "explanation": "This is the supplied citation route, not a rule for every article. Reaching the original paper lets you inspect its methods; it does not establish that the claim is correct.",
+              "correct_answers": [
+                "Viral post",
+                "News article",
+                "University press release",
+                "Original research paper"
+              ],
+              "ordered": true,
+              "source_ids": [
+                "health_ads"
+              ],
+              "answer_mode": "ordered_selection"
+            },
+            {
+              "id": "2.3.2",
+              "type": "choice",
+              "prompt": "A news article links to a university press release. Are you at the study yet?",
+              "scenario": null,
+              "options": [
+                "No; follow the research citation in the release",
+                "Yes",
+                "A press release is always false"
+              ],
+              "correct_answer_indices": [
+                0
+              ],
+              "explanation": "Press releases summarize research and may promote it. Continue to the original report.",
+              "correct_answers": [
+                "No; follow the research citation in the release"
+              ],
+              "source_ids": [
+                "health_ads"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "2.3.3",
+              "type": "sort",
+              "prompt": "Which actions help verify the trail?",
+              "scenario": null,
+              "options": [
+                "Compare the paper title with the cited claim",
+                "Treat a broken link as proof of effectiveness",
+                "Check publication date and participants",
+                "Assume every linked paper supports the ad"
+              ],
+              "correct_answer_indices": [
+                0,
+                1,
+                0,
+                1
+              ],
+              "explanation": "Check that the citation actually addresses the product and claim. A link alone is not substantiation.",
+              "categories": [
+                "Helpful",
+                "Unreliable shortcut"
+              ],
+              "correct_matches": [
+                {
+                  "option": "Compare the paper title with the cited claim",
+                  "category": "Helpful"
+                },
+                {
+                  "option": "Treat a broken link as proof of effectiveness",
+                  "category": "Unreliable shortcut"
+                },
+                {
+                  "option": "Check publication date and participants",
+                  "category": "Helpful"
+                },
+                {
+                  "option": "Assume every linked paper supports the ad",
+                  "category": "Unreliable shortcut"
+                }
+              ],
+              "source_ids": [
+                "health_ads"
+              ],
+              "answer_mode": "category_assignment"
+            },
+            {
+              "id": "2.3.4",
+              "type": "choice",
+              "prompt": "The linked paper studies an ingredient, not the marketed blend. What is the issue?",
+              "scenario": null,
+              "options": [
+                "There is no issue",
+                "The products may differ in dose, formulation, and effects",
+                "Any ingredient paper proves every blend"
+              ],
+              "correct_answer_indices": [
+                1
+              ],
+              "explanation": "Evidence about an ingredient may not support claims about a different finished product.",
+              "correct_answers": [
+                "The products may differ in dose, formulation, and effects"
+              ],
+              "source_ids": [
+                "health_ads"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "2.3.5",
+              "type": "choice",
+              "prompt": "Field test: you cannot find the cited paper. What can you conclude?",
+              "scenario": null,
+              "options": [
+                "The claim remains unverified from available information",
+                "The researchers definitely lied",
+                "The result is verified"
+              ],
+              "correct_answer_indices": [
+                0
+              ],
+              "explanation": "Missing evidence limits what you can conclude. Ask for a full reference rather than filling the gap with certainty.",
+              "correct_answers": [
+                "The claim remains unverified from available information"
+              ],
+              "source_ids": [
+                "health_ads"
+              ],
+              "answer_mode": "single_selection"
+            }
+          ]
+        },
+        {
+          "id": "2.4",
+          "title": "Is the Evidence Actually Strong?",
+          "questions": [
+            {
+              "id": "2.4.1",
+              "type": "match",
+              "prompt": "Match the design with its description.",
+              "scenario": null,
+              "options": [
+                "Observational study",
+                "Randomized trial",
+                "Systematic review"
+              ],
+              "correct_answer_indices": [
+                1,
+                0,
+                2
+              ],
+              "explanation": "Different designs answer different questions. The label alone does not guarantee rigor.",
+              "categories": [
+                "Randomly assigns treatment and comparison",
+                "Watches patterns without assigning treatment",
+                "Uses explicit methods to find and assess studies"
+              ],
+              "correct_matches": [
+                {
+                  "option": "Observational study",
+                  "category": "Watches patterns without assigning treatment"
+                },
+                {
+                  "option": "Randomized trial",
+                  "category": "Randomly assigns treatment and comparison"
+                },
+                {
+                  "option": "Systematic review",
+                  "category": "Uses explicit methods to find and assess studies"
+                }
+              ],
+              "source_ids": [
+                "health_ads"
+              ],
+              "answer_mode": "category_assignment"
+            },
+            {
+              "id": "2.4.2",
+              "type": "choice",
+              "prompt": "Which more directly tests whether FocusLeaf improves memory?",
+              "scenario": null,
+              "options": [
+                "12 reviews selected by a seller",
+                "A well-run randomized placebo-controlled trial using memory tests",
+                "A survey of the seller’s employees"
+              ],
+              "correct_answer_indices": [
+                1
+              ],
+              "explanation": "Random assignment and a comparison group help separate the product effect from other explanations.",
+              "correct_answers": [
+                "A well-run randomized placebo-controlled trial using memory tests"
+              ],
+              "source_ids": [
+                "health_ads"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "2.4.3",
+              "type": "flags",
+              "prompt": "Select TWO limitations of a 10-person, uncontrolled trial lasting one week.",
+              "scenario": null,
+              "options": [
+                "Results include uncertainty",
+                "Authors report the methods",
+                "Small sample",
+                "No comparison group"
+              ],
+              "correct_answer_indices": [
+                2,
+                3
+              ],
+              "explanation": "A small uncontrolled study cannot reliably separate treatment effects from chance or other influences. Reporting uncertainty is a strength.",
+              "correct_answers": [
+                "Small sample",
+                "No comparison group"
+              ],
+              "source_ids": [
+                "health_ads"
+              ],
+              "answer_mode": "multiple_selection"
+            },
+            {
+              "id": "2.4.4",
+              "type": "swipe",
+              "prompt": "Assess the wording shown. This is not a decision about whether to use the product.",
+              "scenario": "“This review suggests a possible benefit, but its studies are small and inconsistent.”",
+              "options": [
+                "Overstated or misleading wording",
+                "Not enough detail to assess the wording",
+                "Wording acknowledges limits"
+              ],
+              "correct_answer_indices": [
+                2
+              ],
+              "explanation": "The statement acknowledges uncertainty. Check the review and its included studies before accepting its conclusion.",
+              "correct_answers": [
+                "Wording acknowledges limits"
+              ],
+              "source_ids": [
+                "health_ads"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "2.4.5",
+              "type": "choice",
+              "prompt": "Field test: a large study measures skin moisture; an ad claims it treats eczema. Is the claim supported?",
+              "scenario": null,
+              "options": [
+                "Yes, size solves every problem",
+                "Not by that outcome alone",
+                "Yes, both involve skin"
+              ],
+              "correct_answer_indices": [
+                1
+              ],
+              "explanation": "Relevance matters alongside sample size. Skin moisture and treating a disease are different claims.",
+              "correct_answers": [
+                "Not by that outcome alone"
+              ],
+              "source_ids": [
+                "health_ads"
+              ],
+              "answer_mode": "single_selection"
+            }
+          ]
+        },
+        {
+          "id": "2.5",
+          "title": "Become an Evidence Detective",
+          "questions": [
+            {
+              "id": "2.5.1",
+              "type": "trail",
+              "prompt": "Put this fictional citation trail in the order followed, starting with the post.",
+              "scenario": "Fictional practice report: MemoryMint was studied in 24 people for two weeks without a comparison group. Their scores on a repeated memory test improved. The report did not test whether it prevents dementia. This is an invented teaching scenario, not a real study. In this exercise, the post cites a news article; the article cites a university press release; the release cites the original research paper. There are no real links to open.",
+              "options": [
+                "University press release",
+                "Viral post",
+                "Original research paper",
+                "News article"
+              ],
+              "correct_answer_indices": [
+                1,
+                3,
+                0,
+                2
+              ],
+              "explanation": "This is the supplied citation route, not a rule for every article. Reaching the original paper lets you inspect its methods; it does not establish that the claim is correct.",
+              "correct_answers": [
+                "Viral post",
+                "News article",
+                "University press release",
+                "Original research paper"
+              ],
+              "ordered": true,
+              "source_ids": [
+                "health_ads"
+              ],
+              "answer_mode": "ordered_selection"
+            },
+            {
+              "id": "2.5.2",
+              "type": "flags",
+              "prompt": "Select THREE study features that limit what this brief report can establish about dementia prevention.",
+              "scenario": "Fictional practice report: MemoryMint was studied in 24 people for two weeks without a comparison group. Their scores on a repeated memory test improved. The report did not test whether it prevents dementia. This is an invented teaching scenario, not a real study.",
+              "options": [
+                "Only 24 participants",
+                "The product has a green label",
+                "Only two weeks of follow-up",
+                "No control group"
+              ],
+              "correct_answer_indices": [
+                0,
+                2,
+                3
+              ],
+              "explanation": "Size, comparison, and duration limit confidence. Packaging color is irrelevant to study quality.",
+              "correct_answers": [
+                "Only 24 participants",
+                "Only two weeks of follow-up",
+                "No control group"
+              ],
+              "source_ids": [
+                "health_ads"
+              ],
+              "answer_mode": "multiple_selection"
+            },
+            {
+              "id": "2.5.3",
+              "type": "choice",
+              "prompt": "The fictional report says memory-test scores improved. What else could explain that?",
+              "scenario": "Fictional practice report: MemoryMint was studied in 24 people for two weeks without a comparison group. Their scores on a repeated memory test improved. The report did not test whether it prevents dementia. This is an invented teaching scenario, not a real study.",
+              "options": [
+                "Nothing else is possible",
+                "Practice from repeating the test",
+                "Only the supplement"
+              ],
+              "correct_answer_indices": [
+                1
+              ],
+              "explanation": "Practice effects and other changes can affect scores. A well-designed comparison helps evaluate them.",
+              "correct_answers": [
+                "Practice from repeating the test"
+              ],
+              "source_ids": [
+                "health_ads"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "2.5.4",
+              "type": "build",
+              "prompt": "Build the most accurate summary.",
+              "scenario": "Fictional practice report: MemoryMint was studied in 24 people for two weeks without a comparison group. Their scores on a repeated memory test improved. The report did not test whether it prevents dementia. This is an invented teaching scenario, not a real study.",
+              "options": [
+                "in a small uncontrolled study,",
+                "but the cause is uncertain.",
+                "Memory doubled for everyone.",
+                "Scores improved"
+              ],
+              "correct_answer_indices": [
+                3,
+                0,
+                1
+              ],
+              "explanation": "This reports the observed change while preserving uncertainty about its cause.",
+              "correct_answers": [
+                "Scores improved",
+                "in a small uncontrolled study,",
+                "but the cause is uncertain."
+              ],
+              "ordered": true,
+              "assembled_answer": "Scores improved in a small uncontrolled study, but the cause is uncertain.",
+              "source_ids": [
+                "health_ads"
+              ],
+              "answer_mode": "ordered_selection"
+            },
+            {
+              "id": "2.5.5",
+              "type": "choice",
+              "prompt": "Field test: should the post promise that MemoryMint prevents dementia?",
+              "scenario": "Fictional practice report: MemoryMint was studied in 24 people for two weeks without a comparison group. Their scores on a repeated memory test improved. The report did not test whether it prevents dementia. This is an invented teaching scenario, not a real study.",
+              "options": [
+                "Yes, if an influencer says so",
+                "No; the study did not establish dementia prevention",
+                "Yes, any memory score proves prevention"
+              ],
+              "correct_answer_indices": [
+                1
+              ],
+              "explanation": "A brief test result does not establish long-term disease prevention. The claim goes beyond the evidence.",
+              "correct_answers": [
+                "No; the study did not establish dementia prevention"
+              ],
+              "source_ids": [
+                "health_ads"
+              ],
+              "answer_mode": "single_selection"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "What Regulatory Status Really Means",
+      "lessons": [
+        {
+          "id": "3.1",
+          "title": "Who Is the FDA?",
+          "questions": [
+            {
+              "id": "3.1.1",
+              "type": "match",
+              "prompt": "Match the category with its oversight.",
+              "scenario": null,
+              "options": [
+                "Dietary supplement",
+                "New prescription drug",
+                "Certain medical devices"
+              ],
+              "correct_answer_indices": [
+                2,
+                0,
+                1
+              ],
+              "explanation": "The FDA’s role differs by product. Supplements still have safety, manufacturing, and labeling requirements.",
+              "categories": [
+                "FDA reviews evidence before approval",
+                "May use clearance or approval pathways",
+                "Generally no FDA premarket approval"
+              ],
+              "correct_matches": [
+                {
+                  "option": "Dietary supplement",
+                  "category": "Generally no FDA premarket approval"
+                },
+                {
+                  "option": "New prescription drug",
+                  "category": "FDA reviews evidence before approval"
+                },
+                {
+                  "option": "Certain medical devices",
+                  "category": "May use clearance or approval pathways"
+                }
+              ],
+              "source_ids": [
+                "supplements",
+                "approval"
+              ],
+              "answer_mode": "category_assignment"
+            },
+            {
+              "id": "3.1.2",
+              "type": "swipe",
+              "prompt": "Assess the wording shown. This is not a decision about whether to use the product.",
+              "scenario": "A shop displays a badge saying only “FDA.” No product type, approval claim, or record is provided.",
+              "options": [
+                "Wording acknowledges limits",
+                "Not enough detail to assess the wording",
+                "Overstated or misleading wording"
+              ],
+              "correct_answer_indices": [
+                1
+              ],
+              "explanation": "The badge does not say which regulatory status is being claimed. Ask for the product category and exact record. FDA oversight is not a promise of zero risk.",
+              "correct_answers": [
+                "Not enough detail to assess the wording"
+              ],
+              "source_ids": [
+                "supplements",
+                "approval"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "3.1.3",
+              "type": "choice",
+              "prompt": "Which U.S. agency generally oversees deceptive advertising for dietary supplements?",
+              "scenario": null,
+              "options": [
+                "FTC",
+                "The store’s loyalty program",
+                "A social platform’s fan club"
+              ],
+              "correct_answer_indices": [
+                0
+              ],
+              "explanation": "The FTC generally oversees supplement advertising; the FDA oversees supplement labeling and other product requirements. Prescription-drug advertising has a different division of responsibility.",
+              "correct_answers": [
+                "FTC"
+              ],
+              "source_ids": [
+                "supplements",
+                "health_ads"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "3.1.4",
+              "type": "sort",
+              "prompt": "Sort these statements.",
+              "scenario": null,
+              "options": [
+                "Supplements have legal requirements",
+                "Every product on a shelf is FDA approved",
+                "FDA can take enforcement action",
+                "Approval means no side effects"
+              ],
+              "correct_answer_indices": [
+                0,
+                1,
+                0,
+                1
+              ],
+              "explanation": "Availability is not proof of approval, and approval is not a promise of zero risk.",
+              "categories": [
+                "Accurate",
+                "Misleading"
+              ],
+              "correct_matches": [
+                {
+                  "option": "Supplements have legal requirements",
+                  "category": "Accurate"
+                },
+                {
+                  "option": "Every product on a shelf is FDA approved",
+                  "category": "Misleading"
+                },
+                {
+                  "option": "FDA can take enforcement action",
+                  "category": "Accurate"
+                },
+                {
+                  "option": "Approval means no side effects",
+                  "category": "Misleading"
+                }
+              ],
+              "source_ids": [
+                "supplements",
+                "approval"
+              ],
+              "answer_mode": "category_assignment"
+            },
+            {
+              "id": "3.1.5",
+              "type": "choice",
+              "prompt": "Field test: a shop says “all our wellness goods are FDA approved.” Your next question?",
+              "scenario": null,
+              "options": [
+                "What category is each product, and what is its verifiable status?",
+                "How large is the shop?",
+                "Does the bag look official?"
+              ],
+              "correct_answer_indices": [
+                0
+              ],
+              "explanation": "Check the product’s category and exact status. A blanket statement can hide important differences.",
+              "correct_answers": [
+                "What category is each product, and what is its verifiable status?"
+              ],
+              "source_ids": [
+                "supplements",
+                "approval"
+              ],
+              "answer_mode": "single_selection"
+            }
+          ]
+        },
+        {
+          "id": "3.2",
+          "title": "FDA Approved, Cleared, or Registered?",
+          "questions": [
+            {
+              "id": "3.2.1",
+              "type": "match",
+              "prompt": "Match the regulatory term.",
+              "scenario": null,
+              "options": [
+                "Approved",
+                "510(k) cleared",
+                "Facility registered"
+              ],
+              "correct_answer_indices": [
+                2,
+                0,
+                1
+              ],
+              "explanation": "These are distinct concepts. Neither registration nor clearance should be relabeled as approval.",
+              "categories": [
+                "Device substantially equivalent to a legally marketed predicate",
+                "Establishment recorded; not product endorsement",
+                "FDA reviewed applicable evidence for marketing approval"
+              ],
+              "correct_matches": [
+                {
+                  "option": "Approved",
+                  "category": "FDA reviewed applicable evidence for marketing approval"
+                },
+                {
+                  "option": "510(k) cleared",
+                  "category": "Device substantially equivalent to a legally marketed predicate"
+                },
+                {
+                  "option": "Facility registered",
+                  "category": "Establishment recorded; not product endorsement"
+                }
+              ],
+              "source_ids": [
+                "supplements",
+                "approval",
+                "device_clearance",
+                "device_registration"
+              ],
+              "answer_mode": "category_assignment"
+            },
+            {
+              "id": "3.2.2",
+              "type": "flags",
+              "prompt": "Select TWO misleading leaps on a fictional package.",
+              "scenario": null,
+              "options": [
+                "Check the exact product record",
+                "Device cleared for one use → proven for every use",
+                "Made in an FDA-registered facility → FDA approves this pill",
+                "Read the intended use"
+              ],
+              "correct_answer_indices": [
+                1,
+                2
+              ],
+              "explanation": "A facility record is not product approval. A device’s status applies to its evaluated intended use.",
+              "correct_answers": [
+                "Device cleared for one use → proven for every use",
+                "Made in an FDA-registered facility → FDA approves this pill"
+              ],
+              "source_ids": [
+                "supplements",
+                "approval",
+                "device_clearance",
+                "device_registration"
+              ],
+              "answer_mode": "multiple_selection"
+            },
+            {
+              "id": "3.2.3",
+              "type": "swipe",
+              "prompt": "Assess the wording shown. This is not a decision about whether to use the product.",
+              "scenario": "“Our factory is registered, so our supplement is FDA approved.”",
+              "options": [
+                "Not enough detail to assess the wording",
+                "Overstated or misleading wording",
+                "Wording acknowledges limits"
+              ],
+              "correct_answer_indices": [
+                1
+              ],
+              "explanation": "Registration does not mean the FDA reviewed or approved the supplement’s safety and effectiveness.",
+              "correct_answers": [
+                "Overstated or misleading wording"
+              ],
+              "source_ids": [
+                "supplements",
+                "approval"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "3.2.4",
+              "type": "choice",
+              "prompt": "A device has a clearance record. What should you compare?",
+              "scenario": null,
+              "options": [
+                "Only the packaging color",
+                "The influencer’s discount",
+                "Exact model and intended use"
+              ],
+              "correct_answer_indices": [
+                2
+              ],
+              "explanation": "Ensure the record actually matches the device and the use being advertised.",
+              "correct_answers": [
+                "Exact model and intended use"
+              ],
+              "source_ids": [
+                "supplements",
+                "approval",
+                "device_clearance",
+                "device_registration"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "3.2.5",
+              "type": "choice",
+              "prompt": "Field test: a badge says “FDA registered,” with no product approval record. Best conclusion?",
+              "scenario": null,
+              "options": [
+                "Registration alone does not establish product approval",
+                "The badge proves a clinical benefit",
+                "FDA has endorsed the health claim"
+              ],
+              "correct_answer_indices": [
+                0
+              ],
+              "explanation": "Do not turn a registration claim into a conclusion about approval or effectiveness.",
+              "correct_answers": [
+                "Registration alone does not establish product approval"
+              ],
+              "source_ids": [
+                "supplements",
+                "approval"
+              ],
+              "answer_mode": "single_selection"
+            }
+          ]
+        },
+        {
+          "id": "3.3",
+          "title": "Supplements vs. Medications",
+          "questions": [
+            {
+              "id": "3.3.1",
+              "type": "sort",
+              "prompt": "Sort by the stated product category in these simulations.",
+              "scenario": null,
+              "options": [
+                "Bottle labeled dietary supplement",
+                "Prescription tablet with an approved drug application",
+                "Capsules labeled herbal supplement",
+                "OTC drug with Drug Facts"
+              ],
+              "correct_answer_indices": [
+                1,
+                0,
+                1,
+                0
+              ],
+              "explanation": "Labeling helps identify the category; intended use and claims also matter legally.",
+              "categories": [
+                "Drug",
+                "Supplement"
+              ],
+              "correct_matches": [
+                {
+                  "option": "Bottle labeled dietary supplement",
+                  "category": "Supplement"
+                },
+                {
+                  "option": "Prescription tablet with an approved drug application",
+                  "category": "Drug"
+                },
+                {
+                  "option": "Capsules labeled herbal supplement",
+                  "category": "Supplement"
+                },
+                {
+                  "option": "OTC drug with Drug Facts",
+                  "category": "Drug"
+                }
+              ],
+              "source_ids": [
+                "supplements",
+                "approval"
+              ],
+              "answer_mode": "category_assignment"
+            },
+            {
+              "id": "3.3.2",
+              "type": "choice",
+              "prompt": "Who is responsible for a supplement’s safety and lawful labeling?",
+              "scenario": null,
+              "options": [
+                "Only the customer",
+                "No one",
+                "The manufacturer or distributor"
+              ],
+              "correct_answer_indices": [
+                2
+              ],
+              "explanation": "Companies are responsible for compliance; FDA oversight and enforcement still apply.",
+              "correct_answers": [
+                "The manufacturer or distributor"
+              ],
+              "source_ids": [
+                "supplements",
+                "approval"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "3.3.3",
+              "type": "swipe",
+              "prompt": "Assess the wording shown. This is not a decision about whether to use the product.",
+              "scenario": "“Supplements are not FDA-approved before sale, but they still have to meet legal requirements.”",
+              "options": [
+                "Wording acknowledges limits",
+                "Overstated or misleading wording",
+                "Not enough detail to assess the wording"
+              ],
+              "correct_answer_indices": [
+                0
+              ],
+              "explanation": "This wording distinguishes lack of premarket product approval from lack of regulation. It does not establish that a particular supplement works.",
+              "correct_answers": [
+                "Wording acknowledges limits"
+              ],
+              "source_ids": [
+                "supplements",
+                "approval"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "3.3.4",
+              "type": "choice",
+              "prompt": "Must every OTC medicine have its own approved application?",
+              "scenario": null,
+              "options": [
+                "OTC medicines have no rules",
+                "Yes, without exception",
+                "No; some can be marketed under applicable OTC monograph requirements"
+              ],
+              "correct_answer_indices": [
+                2
+              ],
+              "explanation": "OTC drugs can follow different legal pathways. Do not equate lack of individual approval with lack of regulation.",
+              "correct_answers": [
+                "No; some can be marketed under applicable OTC monograph requirements"
+              ],
+              "source_ids": [
+                "otc_pathways"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "3.3.5",
+              "type": "choice",
+              "prompt": "Field test: a supplement says “supports normal digestion.” Does that establish effectiveness?",
+              "scenario": null,
+              "options": [
+                "No; examine supporting evidence and relevant warnings",
+                "Yes, all supplements are tested by FDA",
+                "Yes, the label is proof"
+              ],
+              "correct_answer_indices": [
+                0
+              ],
+              "explanation": "A structure/function claim still needs substantiation. The wording itself does not establish a clinical benefit.",
+              "correct_answers": [
+                "No; examine supporting evidence and relevant warnings"
+              ],
+              "source_ids": [
+                "supplements",
+                "approval"
+              ],
+              "answer_mode": "single_selection"
+            }
+          ]
+        },
+        {
+          "id": "3.4",
+          "title": "When Marketing Crosses the Line",
+          "questions": [
+            {
+              "id": "3.4.1",
+              "type": "flags",
+              "prompt": "Select TWO claims that raise disease-treatment or endorsement concerns on a supplement ad.",
+              "scenario": null,
+              "options": [
+                "FDA endorses this supplement",
+                "Contains vitamin C",
+                "Supports normal muscle function",
+                "Cures cancer"
+              ],
+              "correct_answer_indices": [
+                0,
+                3
+              ],
+              "explanation": "Disease-cure claims can bring drug requirements into play. FDA does not endorse supplements. Other claims still need truthful support.",
+              "correct_answers": [
+                "FDA endorses this supplement",
+                "Cures cancer"
+              ],
+              "source_ids": [
+                "supplements",
+                "health_ads"
+              ],
+              "answer_mode": "multiple_selection"
+            },
+            {
+              "id": "3.4.2",
+              "type": "match",
+              "prompt": "Match the wording to the claim type.",
+              "scenario": null,
+              "options": [
+                "Supports normal bone health",
+                "Treats osteoporosis",
+                "Contains 60 capsules"
+              ],
+              "correct_answer_indices": [
+                2,
+                1,
+                0
+              ],
+              "explanation": "Supporting normal function and treating a named disease are different claims. Context can also affect the meaning.",
+              "categories": [
+                "Package quantity",
+                "Disease-treatment claim",
+                "Structure/function claim"
+              ],
+              "correct_matches": [
+                {
+                  "option": "Supports normal bone health",
+                  "category": "Structure/function claim"
+                },
+                {
+                  "option": "Treats osteoporosis",
+                  "category": "Disease-treatment claim"
+                },
+                {
+                  "option": "Contains 60 capsules",
+                  "category": "Package quantity"
+                }
+              ],
+              "source_ids": [
+                "supplements",
+                "health_ads"
+              ],
+              "answer_mode": "category_assignment"
+            },
+            {
+              "id": "3.4.3",
+              "type": "choice",
+              "prompt": "Does “not evaluated by FDA” make a supplement’s cancer-cure claim acceptable?",
+              "scenario": null,
+              "options": [
+                "Only in small print",
+                "Yes",
+                "No; a disclaimer does not erase the disease claim"
+              ],
+              "correct_answer_indices": [
+                2
+              ],
+              "explanation": "A disclaimer cannot cancel an unlawful or misleading main message.",
+              "correct_answers": [
+                "No; a disclaimer does not erase the disease claim"
+              ],
+              "source_ids": [
+                "supplements",
+                "health_ads"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "3.4.4",
+              "type": "swipe",
+              "prompt": "Assess the wording shown. This is not a decision about whether to use the product.",
+              "scenario": "“Government-approved miracle supplement—cures arthritis!”",
+              "options": [
+                "Not enough detail to assess the wording",
+                "Overstated or misleading wording",
+                "Wording acknowledges limits"
+              ],
+              "correct_answer_indices": [
+                1
+              ],
+              "explanation": "Both the approval implication and the disease-cure promise need scrutiny.",
+              "correct_answers": [
+                "Overstated or misleading wording"
+              ],
+              "source_ids": [
+                "supplements",
+                "health_ads"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "3.4.5",
+              "type": "choice",
+              "prompt": "Field test: a seller replaces “cures diabetes” with “supports blood sugar” but keeps testimonials promising a cure. Is the overall message fixed?",
+              "scenario": null,
+              "options": [
+                "No; the implied disease claim can remain",
+                "Testimonials never count",
+                "Automatically yes"
+              ],
+              "correct_answer_indices": [
+                0
+              ],
+              "explanation": "The full advertisement matters, including implied claims conveyed by testimonials.",
+              "correct_answers": [
+                "No; the implied disease claim can remain"
+              ],
+              "source_ids": [
+                "supplements",
+                "health_ads"
+              ],
+              "answer_mode": "single_selection"
+            }
+          ]
+        },
+        {
+          "id": "3.5",
+          "title": "The Regulation Detective",
+          "questions": [
+            {
+              "id": "3.5.1",
+              "type": "match",
+              "prompt": "Match the fictional dossier to a justified conclusion.",
+              "scenario": null,
+              "options": [
+                "Medora: approved for its labeled use",
+                "Herbora: dietary supplement",
+                "PulsePatch: device clearance"
+              ],
+              "correct_answer_indices": [
+                0,
+                2,
+                1
+              ],
+              "explanation": "These simulated statuses teach distinctions; they are not real product records.",
+              "categories": [
+                "Approval does not mean zero risk",
+                "Check cleared intended use; not blanket approval",
+                "No premarket FDA approval; legal rules still apply"
+              ],
+              "correct_matches": [
+                {
+                  "option": "Medora: approved for its labeled use",
+                  "category": "Approval does not mean zero risk"
+                },
+                {
+                  "option": "Herbora: dietary supplement",
+                  "category": "No premarket FDA approval; legal rules still apply"
+                },
+                {
+                  "option": "PulsePatch: device clearance",
+                  "category": "Check cleared intended use; not blanket approval"
+                }
+              ],
+              "source_ids": [
+                "supplements",
+                "approval",
+                "device_clearance",
+                "device_registration"
+              ],
+              "answer_mode": "category_assignment"
+            },
+            {
+              "id": "3.5.2",
+              "type": "choice",
+              "prompt": "Herbora’s factory is registered. Can you call the supplement approved?",
+              "scenario": null,
+              "options": [
+                "Yes",
+                "Only if it is expensive",
+                "No"
+              ],
+              "correct_answer_indices": [
+                2
+              ],
+              "explanation": "Facility registration does not confer product approval.",
+              "correct_answers": [
+                "No"
+              ],
+              "source_ids": [
+                "supplements",
+                "approval"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "3.5.3",
+              "type": "flags",
+              "prompt": "Select TWO details needed to verify PulsePatch’s claimed status.",
+              "scenario": null,
+              "options": [
+                "Exact device model",
+                "A promotional countdown",
+                "Cleared intended use",
+                "A celebrity endorsement"
+              ],
+              "correct_answer_indices": [
+                0,
+                2
+              ],
+              "explanation": "Match the actual device and indication to the official record, not to marketing cues.",
+              "correct_answers": [
+                "Exact device model",
+                "Cleared intended use"
+              ],
+              "source_ids": [
+                "supplements",
+                "approval",
+                "device_clearance",
+                "device_registration"
+              ],
+              "answer_mode": "multiple_selection"
+            },
+            {
+              "id": "3.5.4",
+              "type": "swipe",
+              "prompt": "Assess the wording shown. This is not a decision about whether to use the product.",
+              "scenario": "“Medora is approved for one use, so it is safe for everyone.”",
+              "options": [
+                "Overstated or misleading wording",
+                "Wording acknowledges limits",
+                "Not enough detail to assess the wording"
+              ],
+              "correct_answer_indices": [
+                0
+              ],
+              "explanation": "An approved medicine still has contraindications, interactions, and individual risks.",
+              "correct_answers": [
+                "Overstated or misleading wording"
+              ],
+              "source_ids": [
+                "approval"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "3.5.5",
+              "type": "choice",
+              "prompt": "Field test: which summary is most defensible?",
+              "scenario": null,
+              "options": [
+                "Each status answers different questions; read evidence, intended use, and warnings",
+                "All three have the same level of FDA review",
+                "Only the product color matters"
+              ],
+              "correct_answer_indices": [
+                0
+              ],
+              "explanation": "Category-specific oversight and the actual evidence must be considered together.",
+              "correct_answers": [
+                "Each status answers different questions; read evidence, intended use, and warnings"
+              ],
+              "source_ids": [
+                "supplements",
+                "approval"
+              ],
+              "answer_mode": "single_selection"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "How to Read a Medicine Label",
+      "lessons": [
+        {
+          "id": "4.1",
+          "title": "What’s Actually Inside?",
+          "questions": [
+            {
+              "id": "4.1.1",
+              "type": "label",
+              "prompt": "Find the active ingredient in this fictional label.",
+              "scenario": null,
+              "options": [
+                "Inactive ingredients: starch, coloring",
+                "Active ingredient: Ingredient A — 100 mg per tablet",
+                "Other information: store dry",
+                "Purpose: temporary symptom relief"
+              ],
+              "correct_answer_indices": [
+                1
+              ],
+              "explanation": "The active-ingredient section identifies the therapeutic substance and strength. Ingredient A is a fictional teaching example.",
+              "correct_answers": [
+                "Active ingredient: Ingredient A — 100 mg per tablet"
+              ],
+              "source_ids": [
+                "drug_label",
+                "otc_use"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "4.1.2",
+              "type": "match",
+              "prompt": "Match the label term.",
+              "scenario": null,
+              "options": [
+                "Active ingredient",
+                "Inactive ingredient",
+                "Brand name"
+              ],
+              "correct_answer_indices": [
+                1,
+                2,
+                0
+              ],
+              "explanation": "Products with similar brand names can contain different active ingredients. Inactive ingredients are not irrelevant to allergies.",
+              "categories": [
+                "Marketing name; may cover several formulations",
+                "Substance producing the intended therapeutic effect",
+                "Formulation component such as a binder"
+              ],
+              "correct_matches": [
+                {
+                  "option": "Active ingredient",
+                  "category": "Substance producing the intended therapeutic effect"
+                },
+                {
+                  "option": "Inactive ingredient",
+                  "category": "Formulation component such as a binder"
+                },
+                {
+                  "option": "Brand name",
+                  "category": "Marketing name; may cover several formulations"
+                }
+              ],
+              "source_ids": [
+                "drug_label",
+                "otc_use"
+              ],
+              "answer_mode": "category_assignment"
+            },
+            {
+              "id": "4.1.3",
+              "type": "choice",
+              "prompt": "Two boxes share a brand but have “day” and “night” versions. What should you compare?",
+              "scenario": null,
+              "options": [
+                "Active ingredients and warnings",
+                "Only logo size",
+                "Only price"
+              ],
+              "correct_answer_indices": [
+                0
+              ],
+              "explanation": "Different formulations may include different ingredients and risks.",
+              "correct_answers": [
+                "Active ingredients and warnings"
+              ],
+              "source_ids": [
+                "drug_label",
+                "otc_use"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "4.1.4",
+              "type": "sort",
+              "prompt": "Sort these fictional label entries.",
+              "scenario": null,
+              "options": [
+                "Ingredient A: pain reliever",
+                "Starch: binder",
+                "Ingredient B: antihistamine",
+                "Flavoring"
+              ],
+              "correct_answer_indices": [
+                0,
+                1,
+                0,
+                1
+              ],
+              "explanation": "These simulated roles illustrate how to read the sections. Always check the actual label of a real product.",
+              "categories": [
+                "Active ingredient",
+                "Inactive ingredient"
+              ],
+              "correct_matches": [
+                {
+                  "option": "Ingredient A: pain reliever",
+                  "category": "Active ingredient"
+                },
+                {
+                  "option": "Starch: binder",
+                  "category": "Inactive ingredient"
+                },
+                {
+                  "option": "Ingredient B: antihistamine",
+                  "category": "Active ingredient"
+                },
+                {
+                  "option": "Flavoring",
+                  "category": "Inactive ingredient"
+                }
+              ],
+              "source_ids": [
+                "drug_label",
+                "otc_use"
+              ],
+              "answer_mode": "category_assignment"
+            },
+            {
+              "id": "4.1.5",
+              "type": "choice",
+              "prompt": "Field test: you have a known coloring allergy. Which label section also matters?",
+              "scenario": null,
+              "options": [
+                "Inactive ingredients",
+                "Only the barcode",
+                "Only the brand name"
+              ],
+              "correct_answer_indices": [
+                0
+              ],
+              "explanation": "Inactive ingredients may contain substances relevant to allergies. Ask a pharmacist if you are unsure.",
+              "correct_answers": [
+                "Inactive ingredients"
+              ],
+              "source_ids": [
+                "drug_label",
+                "otc_use"
+              ],
+              "answer_mode": "single_selection"
+            }
+          ]
+        },
+        {
+          "id": "4.2",
+          "title": "Understanding Dosage",
+          "questions": [
+            {
+              "id": "4.2.1",
+              "type": "match",
+              "prompt": "Match the unit or phrase.",
+              "scenario": null,
+              "options": [
+                "mg",
+                "mL",
+                "100 mg per tablet"
+              ],
+              "correct_answer_indices": [
+                2,
+                0,
+                1
+              ],
+              "explanation": "Mass, volume, and strength describe different things. Do not infer a personal dose from strength alone.",
+              "categories": [
+                "Volume of liquid",
+                "Amount in one tablet",
+                "Mass of ingredient"
+              ],
+              "correct_matches": [
+                {
+                  "option": "mg",
+                  "category": "Mass of ingredient"
+                },
+                {
+                  "option": "mL",
+                  "category": "Volume of liquid"
+                },
+                {
+                  "option": "100 mg per tablet",
+                  "category": "Amount in one tablet"
+                }
+              ],
+              "source_ids": [
+                "drug_label",
+                "otc_use"
+              ],
+              "answer_mode": "category_assignment"
+            },
+            {
+              "id": "4.2.2",
+              "type": "label",
+              "prompt": "Where would you look for instructions on how to use this simulated medicine?",
+              "scenario": null,
+              "options": [
+                "Inactive ingredients: starch",
+                "Active ingredient: 100 mg per tablet",
+                "Storage: keep dry",
+                "Directions: follow age-specific instructions on the actual package"
+              ],
+              "correct_answer_indices": [
+                3
+              ],
+              "explanation": "Directions explain use. This teaching label is deliberately not a dosing guide.",
+              "correct_answers": [
+                "Directions: follow age-specific instructions on the actual package"
+              ],
+              "source_ids": [
+                "drug_label",
+                "otc_use"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "4.2.3",
+              "type": "choice",
+              "prompt": "Liquid A says 10 mg/mL; Liquid B says 20 mg/mL. What is true?",
+              "scenario": "Both fictional liquids contain the same active ingredient. Compare concentration only, not a personal dose.",
+              "options": [
+                "B has twice the ingredient per mL",
+                "You should take twice as much B",
+                "They contain the same amount per mL"
+              ],
+              "correct_answer_indices": [
+                0
+              ],
+              "explanation": "The concentration differs. This comparison is not advice about how much to take.",
+              "correct_answers": [
+                "B has twice the ingredient per mL"
+              ],
+              "source_ids": [
+                "drug_label",
+                "otc_use"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "4.2.4",
+              "type": "swipe",
+              "prompt": "Assess the wording shown. This is not a decision about whether to use the product.",
+              "scenario": "“Use the measuring device intended for this liquid medicine and follow its instructions, rather than using a kitchen spoon.”",
+              "options": [
+                "Not enough detail to assess the wording",
+                "Wording acknowledges limits",
+                "Overstated or misleading wording"
+              ],
+              "correct_answer_indices": [
+                1
+              ],
+              "explanation": "This gives a useful measuring precaution. Kitchen spoons vary in size. Ask a pharmacist if the correct device or instructions are missing.",
+              "correct_answers": [
+                "Wording acknowledges limits"
+              ],
+              "source_ids": [
+                "drug_label",
+                "otc_use"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "4.2.5",
+              "type": "choice",
+              "prompt": "Field test: a supplement lists a serving of two capsules. Does this tell you a safe individualized dose?",
+              "scenario": null,
+              "options": [
+                "Yes, for everyone",
+                "It means two bottles",
+                "No; serving information is not personalized medical guidance"
+              ],
+              "correct_answer_indices": [
+                2
+              ],
+              "explanation": "Serving size describes label quantities. Personal suitability, warnings, and professional guidance still matter.",
+              "correct_answers": [
+                "No; serving information is not personalized medical guidance"
+              ],
+              "source_ids": [
+                "drug_label",
+                "otc_use",
+                "supplements"
+              ],
+              "answer_mode": "single_selection"
+            }
+          ]
+        },
+        {
+          "id": "4.3",
+          "title": "Warnings Matter",
+          "questions": [
+            {
+              "id": "4.3.1",
+              "type": "label",
+              "prompt": "Find the interaction warning in this fictional label.",
+              "scenario": null,
+              "options": [
+                "Package: 20 tablets",
+                "Warning: ask a pharmacist before combining with other medicines",
+                "Active ingredient: Ingredient B",
+                "Inactive ingredients: starch"
+              ],
+              "correct_answer_indices": [
+                1
+              ],
+              "explanation": "Interaction warnings flag combinations that may require professional review.",
+              "correct_answers": [
+                "Warning: ask a pharmacist before combining with other medicines"
+              ],
+              "source_ids": [
+                "drug_label",
+                "otc_use"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "4.3.2",
+              "type": "match",
+              "prompt": "Match the safety term.",
+              "scenario": null,
+              "options": [
+                "Contraindication",
+                "Interaction",
+                "Side effect"
+              ],
+              "correct_answer_indices": [
+                1,
+                0,
+                2
+              ],
+              "explanation": "Knowing these categories helps you turn label language into specific questions.",
+              "categories": [
+                "One substance changes another’s effects",
+                "A situation in which the product should not be used",
+                "An unintended effect"
+              ],
+              "correct_matches": [
+                {
+                  "option": "Contraindication",
+                  "category": "A situation in which the product should not be used"
+                },
+                {
+                  "option": "Interaction",
+                  "category": "One substance changes another’s effects"
+                },
+                {
+                  "option": "Side effect",
+                  "category": "An unintended effect"
+                }
+              ],
+              "source_ids": [
+                "drug_label",
+                "otc_use"
+              ],
+              "answer_mode": "category_assignment"
+            },
+            {
+              "id": "4.3.3",
+              "type": "swipe",
+              "prompt": "Assess the wording shown. This is not a decision about whether to use the product.",
+              "scenario": "“This is natural, so it cannot interact with medicines.”",
+              "options": [
+                "Not enough detail to assess the wording",
+                "Wording acknowledges limits",
+                "Overstated or misleading wording"
+              ],
+              "correct_answer_indices": [
+                2
+              ],
+              "explanation": "Natural substances can still cause harm or interact with medicines. Check ingredients and warnings.",
+              "correct_answers": [
+                "Overstated or misleading wording"
+              ],
+              "source_ids": [
+                "drug_label",
+                "otc_use",
+                "supplements"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "4.3.4",
+              "type": "flags",
+              "prompt": "Select TWO reasons to consult a pharmacist before use.",
+              "scenario": null,
+              "options": [
+                "You recognize an ingredient to which you are allergic",
+                "You take other medicines and do not understand an interaction warning",
+                "You like the package color",
+                "The logo is familiar"
+              ],
+              "correct_answer_indices": [
+                0,
+                1
+              ],
+              "explanation": "Do not take a product containing a known allergen. A pharmacist can help review ingredients and other medicine interactions.",
+              "correct_answers": [
+                "You recognize an ingredient to which you are allergic",
+                "You take other medicines and do not understand an interaction warning"
+              ],
+              "source_ids": [
+                "drug_label",
+                "otc_use"
+              ],
+              "answer_mode": "multiple_selection"
+            },
+            {
+              "id": "4.3.5",
+              "type": "choice",
+              "prompt": "Field test: a label says “may cause drowsiness.” What is a good next step?",
+              "scenario": null,
+              "options": [
+                "Double the amount",
+                "Follow the warning and ask about activities or combinations that increase risk",
+                "Ignore it because the product is OTC"
+              ],
+              "correct_answer_indices": [
+                1
+              ],
+              "explanation": "OTC status does not remove precautions. Clarify safety questions before use.",
+              "correct_answers": [
+                "Follow the warning and ask about activities or combinations that increase risk"
+              ],
+              "source_ids": [
+                "drug_label",
+                "otc_use"
+              ],
+              "answer_mode": "single_selection"
+            }
+          ]
+        },
+        {
+          "id": "4.4",
+          "title": "Hidden Ingredients and Duplicate Medicines",
+          "questions": [
+            {
+              "id": "4.4.1",
+              "type": "choice",
+              "prompt": "Find the overlapping ingredient in these fictional labels: DayEase contains A + B; NightEase contains A + C.",
+              "scenario": null,
+              "options": [
+                "Ingredient B",
+                "Ingredient C",
+                "Ingredient A"
+              ],
+              "correct_answer_indices": [
+                2
+              ],
+              "explanation": "A appears in both. Taking both can unintentionally add exposure; check with a pharmacist before combining.",
+              "correct_answers": [
+                "Ingredient A"
+              ],
+              "source_ids": [
+                "drug_label",
+                "otc_use"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "4.4.2",
+              "type": "choice",
+              "prompt": "Different brand names guarantee different ingredients. True?",
+              "scenario": null,
+              "options": [
+                "Yes",
+                "Only if the boxes are different colors",
+                "No"
+              ],
+              "correct_answer_indices": [
+                2
+              ],
+              "explanation": "Branding is not a reliable ingredient comparison.",
+              "correct_answers": [
+                "No"
+              ],
+              "source_ids": [
+                "drug_label",
+                "otc_use"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "4.4.3",
+              "type": "sort",
+              "prompt": "Sort these actions when comparing medicines.",
+              "scenario": null,
+              "options": [
+                "List all active ingredients",
+                "Assume “night” means no overlap",
+                "Ask a pharmacist about duplicates",
+                "Use front-of-box claims alone"
+              ],
+              "correct_answer_indices": [
+                1,
+                0,
+                1,
+                0
+              ],
+              "explanation": "The active-ingredient panels, directions, and warnings are more informative than marketing names.",
+              "categories": [
+                "Unreliable",
+                "Helpful"
+              ],
+              "correct_matches": [
+                {
+                  "option": "List all active ingredients",
+                  "category": "Helpful"
+                },
+                {
+                  "option": "Assume “night” means no overlap",
+                  "category": "Unreliable"
+                },
+                {
+                  "option": "Ask a pharmacist about duplicates",
+                  "category": "Helpful"
+                },
+                {
+                  "option": "Use front-of-box claims alone",
+                  "category": "Unreliable"
+                }
+              ],
+              "source_ids": [
+                "drug_label",
+                "otc_use"
+              ],
+              "answer_mode": "category_assignment"
+            },
+            {
+              "id": "4.4.4",
+              "type": "label",
+              "prompt": "What information is missing from this simulated proprietary blend?",
+              "scenario": null,
+              "options": [
+                "Serving size: 1 capsule",
+                "Blend total: 500 mg",
+                "Ingredients: Herb X, Herb Y",
+                "Individual amount of each herb: not listed"
+              ],
+              "correct_answer_indices": [
+                3
+              ],
+              "explanation": "A total blend weight does not disclose each ingredient’s amount, limiting dose-specific evaluation.",
+              "correct_answers": [
+                "Individual amount of each herb: not listed"
+              ],
+              "source_ids": [
+                "drug_label",
+                "otc_use",
+                "supplements"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "4.4.5",
+              "type": "choice",
+              "prompt": "Field test: two cold medicines both contain acetaminophen. What should you do before combining them?",
+              "scenario": null,
+              "options": [
+                "Assume different brands are safe together",
+                "Do not combine them on your own; ask a pharmacist about the duplicate ingredient",
+                "Ignore active ingredients"
+              ],
+              "correct_answer_indices": [
+                1
+              ],
+              "explanation": "Both products contain acetaminophen. Do not take them together on your own; duplicate exposure can cause harm. Ask a pharmacist to help you choose appropriately.",
+              "correct_answers": [
+                "Do not combine them on your own; ask a pharmacist about the duplicate ingredient"
+              ],
+              "source_ids": [
+                "acetaminophen"
+              ],
+              "answer_mode": "single_selection"
+            }
+          ]
+        },
+        {
+          "id": "4.5",
+          "title": "The Label Detective",
+          "questions": [
+            {
+              "id": "4.5.1",
+              "type": "label",
+              "prompt": "Which section tells you what produces the intended effect?",
+              "scenario": null,
+              "options": [
+                "Directions: consult the full product directions",
+                "Other information: store dry",
+                "Warnings: may cause drowsiness",
+                "Active ingredient: Ingredient C"
+              ],
+              "correct_answer_indices": [
+                3
+              ],
+              "explanation": "Start with the active ingredient to understand what the product contains.",
+              "correct_answers": [
+                "Active ingredient: Ingredient C"
+              ],
+              "source_ids": [
+                "drug_label",
+                "otc_use"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "4.5.2",
+              "type": "label",
+              "prompt": "Where would you check whether driving may be affected?",
+              "scenario": null,
+              "options": [
+                "Warnings: may cause drowsiness",
+                "Inactive ingredients: starch",
+                "Package count: 12",
+                "Active ingredient: Ingredient C"
+              ],
+              "correct_answer_indices": [
+                0
+              ],
+              "explanation": "Warnings identify precautions, including effects that can matter for activities such as driving.",
+              "correct_answers": [
+                "Warnings: may cause drowsiness"
+              ],
+              "source_ids": [
+                "drug_label",
+                "otc_use"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "4.5.3",
+              "type": "match",
+              "prompt": "Match the question to the label section.",
+              "scenario": null,
+              "options": [
+                "How is it used?",
+                "What might interact?",
+                "How is it stored?"
+              ],
+              "correct_answer_indices": [
+                0,
+                2,
+                1
+              ],
+              "explanation": "Knowing where to look makes a real label easier to navigate.",
+              "categories": [
+                "Directions",
+                "Other information",
+                "Warnings"
+              ],
+              "correct_matches": [
+                {
+                  "option": "How is it used?",
+                  "category": "Directions"
+                },
+                {
+                  "option": "What might interact?",
+                  "category": "Warnings"
+                },
+                {
+                  "option": "How is it stored?",
+                  "category": "Other information"
+                }
+              ],
+              "source_ids": [
+                "drug_label",
+                "otc_use"
+              ],
+              "answer_mode": "category_assignment"
+            },
+            {
+              "id": "4.5.4",
+              "type": "choice",
+              "prompt": "The label is unreadable in a product photo. What should you do?",
+              "scenario": null,
+              "options": [
+                "Get a legible label or ask a pharmacist",
+                "Use the seller’s slogan as directions",
+                "Guess from the brand"
+              ],
+              "correct_answer_indices": [
+                0
+              ],
+              "explanation": "Missing label information is a reason to seek it, not to guess.",
+              "correct_answers": [
+                "Get a legible label or ask a pharmacist"
+              ],
+              "source_ids": [
+                "drug_label",
+                "otc_use"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "4.5.5",
+              "type": "choice",
+              "prompt": "Field test: you already take a medicine and cannot tell whether Ingredient C overlaps. Best question?",
+              "scenario": null,
+              "options": [
+                "“Can you check these two labels and my medication list for overlap or interactions?”",
+                "“Can I ignore the warning?”",
+                "“Which box looks nicer?”"
+              ],
+              "correct_answer_indices": [
+                0
+              ],
+              "explanation": "Bring exact products and a current medication and supplement list so the pharmacist can give informed guidance.",
+              "correct_answers": [
+                "“Can you check these two labels and my medication list for overlap or interactions?”"
+              ],
+              "source_ids": [
+                "drug_label",
+                "otc_use"
+              ],
+              "answer_mode": "single_selection"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Over-the-Counter vs. Prescription",
+      "lessons": [
+        {
+          "id": "5.1",
+          "title": "What’s the Difference?",
+          "questions": [
+            {
+              "id": "5.1.1",
+              "type": "sort",
+              "prompt": "Sort these common U.S. examples, for the specified forms.",
+              "scenario": null,
+              "options": [
+                "Standard OTC acetaminophen tablets",
+                "Amoxicillin oral capsules",
+                "OTC hydrocortisone 1% cream",
+                "A medicine labeled Rx only"
+              ],
+              "correct_answer_indices": [
+                1,
+                0,
+                1,
+                0
+              ],
+              "explanation": "These specified examples illustrate U.S. categories. Always check the actual formulation and current product label.",
+              "categories": [
+                "Prescription",
+                "OTC"
+              ],
+              "correct_matches": [
+                {
+                  "option": "Standard OTC acetaminophen tablets",
+                  "category": "OTC"
+                },
+                {
+                  "option": "Amoxicillin oral capsules",
+                  "category": "Prescription"
+                },
+                {
+                  "option": "OTC hydrocortisone 1% cream",
+                  "category": "OTC"
+                },
+                {
+                  "option": "A medicine labeled Rx only",
+                  "category": "Prescription"
+                }
+              ],
+              "source_ids": [
+                "otc_use",
+                "health_information"
+              ],
+              "answer_mode": "category_assignment"
+            },
+            {
+              "id": "5.1.2",
+              "type": "choice",
+              "prompt": "What does “OTC” establish?",
+              "scenario": null,
+              "options": [
+                "No side effects are possible",
+                "No label directions are needed",
+                "No prescription is required for that product"
+              ],
+              "correct_answer_indices": [
+                2
+              ],
+              "explanation": "OTC access allows self-selection under labeled conditions; precautions still apply.",
+              "correct_answers": [
+                "No prescription is required for that product"
+              ],
+              "source_ids": [
+                "otc_use",
+                "health_information"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "5.1.3",
+              "type": "swipe",
+              "prompt": "Assess the wording shown. This is not a decision about whether to use the product.",
+              "scenario": "A seller calls a medicine “strong.” No ingredient, formulation, label, or country is specified.",
+              "options": [
+                "Overstated or misleading wording",
+                "Wording acknowledges limits",
+                "Not enough detail to assess the wording"
+              ],
+              "correct_answer_indices": [
+                2
+              ],
+              "explanation": "A strength slogan does not establish prescription status. Check the exact product and local rules; prescription status is not merely a ranking of strength.",
+              "correct_answers": [
+                "Not enough detail to assess the wording"
+              ],
+              "source_ids": [
+                "otc_use",
+                "health_information"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "5.1.4",
+              "type": "match",
+              "prompt": "Match the term.",
+              "scenario": null,
+              "options": [
+                "Rx only",
+                "OTC",
+                "Same ingredient, different formulation"
+              ],
+              "correct_answer_indices": [
+                1,
+                0,
+                2
+              ],
+              "explanation": "The exact product matters. An ingredient name alone may not establish access rules.",
+              "categories": [
+                "Available without a prescription",
+                "Prescription required",
+                "May have a different legal category"
+              ],
+              "correct_matches": [
+                {
+                  "option": "Rx only",
+                  "category": "Prescription required"
+                },
+                {
+                  "option": "OTC",
+                  "category": "Available without a prescription"
+                },
+                {
+                  "option": "Same ingredient, different formulation",
+                  "category": "May have a different legal category"
+                }
+              ],
+              "source_ids": [
+                "otc_use",
+                "health_information"
+              ],
+              "answer_mode": "category_assignment"
+            },
+            {
+              "id": "5.1.5",
+              "type": "choice",
+              "prompt": "Field test: a medicine is OTC abroad. Can you assume the same in the United States?",
+              "scenario": null,
+              "options": [
+                "No; verify U.S. rules for the exact product",
+                "Yes",
+                "Only if it is cheap"
+              ],
+              "correct_answer_indices": [
+                0
+              ],
+              "explanation": "Regulatory categories can vary by country and formulation.",
+              "correct_answers": [
+                "No; verify U.S. rules for the exact product"
+              ],
+              "source_ids": [
+                "otc_use",
+                "health_information"
+              ],
+              "answer_mode": "single_selection"
+            }
+          ]
+        },
+        {
+          "id": "5.2",
+          "title": "Why Can’t I Just Buy It?",
+          "questions": [
+            {
+              "id": "5.2.1",
+              "type": "match",
+              "prompt": "Match the concern to the reason for oversight.",
+              "scenario": null,
+              "options": [
+                "Treatment needs blood-test follow-up",
+                "Similar symptoms have different causes",
+                "Other medicines may change the effect"
+              ],
+              "correct_answer_indices": [
+                0,
+                2,
+                1
+              ],
+              "explanation": "Supervision can address several risks at once. Prescription status is not a simple power scale.",
+              "categories": [
+                "Monitoring",
+                "Interaction review",
+                "Diagnosis"
+              ],
+              "correct_matches": [
+                {
+                  "option": "Treatment needs blood-test follow-up",
+                  "category": "Monitoring"
+                },
+                {
+                  "option": "Similar symptoms have different causes",
+                  "category": "Diagnosis"
+                },
+                {
+                  "option": "Other medicines may change the effect",
+                  "category": "Interaction review"
+                }
+              ],
+              "source_ids": [
+                "otc_use",
+                "health_information"
+              ],
+              "answer_mode": "category_assignment"
+            },
+            {
+              "id": "5.2.2",
+              "type": "choice",
+              "prompt": "Why shouldn’t you use a friend’s leftover prescription?",
+              "scenario": null,
+              "options": [
+                "Prescriptions work only for their purchaser’s name",
+                "It always loses strength immediately",
+                "It may be unsuitable for your condition and health history"
+              ],
+              "correct_answer_indices": [
+                2
+              ],
+              "explanation": "A medicine selected for someone else may be inappropriate for you. Seek assessment rather than sharing prescriptions.",
+              "correct_answers": [
+                "It may be unsuitable for your condition and health history"
+              ],
+              "source_ids": [
+                "otc_use",
+                "health_information"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "5.2.3",
+              "type": "swipe",
+              "prompt": "Assess the wording shown. This is not a decision about whether to use the product.",
+              "scenario": "“If a stronger-looking OTC medicine exists, this prescription must be unnecessary.”",
+              "options": [
+                "Overstated or misleading wording",
+                "Not enough detail to assess the wording",
+                "Wording acknowledges limits"
+              ],
+              "correct_answer_indices": [
+                0
+              ],
+              "explanation": "Different products and conditions have different safety and supervision needs.",
+              "correct_answers": [
+                "Overstated or misleading wording"
+              ],
+              "source_ids": [
+                "otc_use",
+                "health_information"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "5.2.4",
+              "type": "flags",
+              "prompt": "Select TWO useful questions for a prescriber.",
+              "scenario": null,
+              "options": [
+                "Can I give the rest to a friend?",
+                "What follow-up or monitoring is needed?",
+                "How does this interact with my current medicines?",
+                "Can I ignore all warnings?"
+              ],
+              "correct_answer_indices": [
+                1,
+                2
+              ],
+              "explanation": "Ask about the plan and interactions so you understand safe use and follow-up.",
+              "correct_answers": [
+                "What follow-up or monitoring is needed?",
+                "How does this interact with my current medicines?"
+              ],
+              "source_ids": [
+                "otc_use",
+                "health_information"
+              ],
+              "answer_mode": "multiple_selection"
+            },
+            {
+              "id": "5.2.5",
+              "type": "choice",
+              "prompt": "Field test: an online seller offers a prescription-only drug with no prescription. What is the sensible response?",
+              "scenario": null,
+              "options": [
+                "Treat easy access as proof of safety",
+                "Seek a licensed professional and a legitimate pharmacy",
+                "Buy extra to save time"
+              ],
+              "correct_answer_indices": [
+                1
+              ],
+              "explanation": "A seller bypassing appropriate prescription requirements is a warning sign. Do not substitute a sales page for medical evaluation.",
+              "correct_answers": [
+                "Seek a licensed professional and a legitimate pharmacy"
+              ],
+              "source_ids": [
+                "otc_use",
+                "health_information"
+              ],
+              "answer_mode": "single_selection"
+            }
+          ]
+        },
+        {
+          "id": "5.3",
+          "title": "Symptoms Are Clues, Not Diagnoses",
+          "questions": [
+            {
+              "id": "5.3.1",
+              "type": "choice",
+              "prompt": "Two people have a cough. Must they have the same condition?",
+              "scenario": null,
+              "options": [
+                "Yes",
+                "Only if they live together",
+                "No; different conditions can cause similar symptoms"
+              ],
+              "correct_answer_indices": [
+                2
+              ],
+              "explanation": "A shared symptom does not establish a shared diagnosis.",
+              "correct_answers": [
+                "No; different conditions can cause similar symptoms"
+              ],
+              "source_ids": [
+                "otc_use",
+                "health_information"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "5.3.2",
+              "type": "sort",
+              "prompt": "Match each situation to the appropriate next step.",
+              "scenario": null,
+              "options": [
+                "Question about two OTC labels before use",
+                "Persistent symptoms that are worsening",
+                "Unclear warning on a package",
+                "Sudden severe trouble breathing"
+              ],
+              "correct_answer_indices": [
+                2,
+                1,
+                2,
+                0
+              ],
+              "explanation": "Ask about unclear medicine information before use. Worsening symptoms need evaluation. Sudden severe breathing difficulty needs immediate emergency help, not a routine appointment.",
+              "categories": [
+                "Call 911 immediately in the United States",
+                "Arrange medical evaluation",
+                "Ask a pharmacist about the medicine"
+              ],
+              "correct_matches": [
+                {
+                  "option": "Question about two OTC labels before use",
+                  "category": "Ask a pharmacist about the medicine"
+                },
+                {
+                  "option": "Persistent symptoms that are worsening",
+                  "category": "Arrange medical evaluation"
+                },
+                {
+                  "option": "Unclear warning on a package",
+                  "category": "Ask a pharmacist about the medicine"
+                },
+                {
+                  "option": "Sudden severe trouble breathing",
+                  "category": "Call 911 immediately in the United States"
+                }
+              ],
+              "source_ids": [
+                "otc_use",
+                "health_information",
+                "breathing_emergency"
+              ],
+              "answer_mode": "category_assignment"
+            },
+            {
+              "id": "5.3.3",
+              "type": "swipe",
+              "prompt": "Assess the wording shown. This is not a decision about whether to use the product.",
+              "scenario": "“My symptom improved after a product, so it cured the underlying cause.”",
+              "options": [
+                "Wording acknowledges limits",
+                "Not enough detail to assess the wording",
+                "Overstated or misleading wording"
+              ],
+              "correct_answer_indices": [
+                2
+              ],
+              "explanation": "Relief and cure are different. Improvement alone does not establish what caused it or whether the underlying condition resolved.",
+              "correct_answers": [
+                "Overstated or misleading wording"
+              ],
+              "source_ids": [
+                "otc_use",
+                "health_information"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "5.3.4",
+              "type": "choice",
+              "prompt": "What information helps a clinician evaluate symptoms?",
+              "scenario": null,
+              "options": [
+                "Only your preferred diagnosis",
+                "Only the ad you liked",
+                "Onset, duration, changes, and medicines taken"
+              ],
+              "correct_answer_indices": [
+                2
+              ],
+              "explanation": "A clear timeline and medication history help a professional assess possible causes.",
+              "correct_answers": [
+                "Onset, duration, changes, and medicines taken"
+              ],
+              "source_ids": [
+                "otc_use",
+                "health_information"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "5.3.5",
+              "type": "choice",
+              "prompt": "Field test: symptoms keep worsening despite an OTC product. What next?",
+              "scenario": null,
+              "options": [
+                "Assume worsening means it is working",
+                "Seek medical evaluation rather than relying on the ad",
+                "Keep increasing use beyond directions"
+              ],
+              "correct_answer_indices": [
+                1
+              ],
+              "explanation": "Worsening symptoms merit evaluation. Follow product warnings; urgent warning signs require immediate help.",
+              "correct_answers": [
+                "Seek medical evaluation rather than relying on the ad"
+              ],
+              "source_ids": [
+                "otc_use",
+                "health_information"
+              ],
+              "answer_mode": "single_selection"
+            }
+          ]
+        },
+        {
+          "id": "5.4",
+          "title": "When to Ask a Professional",
+          "questions": [
+            {
+              "id": "5.4.1",
+              "type": "match",
+              "prompt": "Match the situation with the most appropriate first action.",
+              "scenario": null,
+              "options": [
+                "Unclear ingredient overlap",
+                "Persistent worsening symptom",
+                "Severe trouble breathing"
+              ],
+              "correct_answer_indices": [
+                0,
+                2,
+                1
+              ],
+              "explanation": "Different concerns require different levels of help. Do not delay emergency care to finish researching a product.",
+              "categories": [
+                "Ask a pharmacist before combining",
+                "Call 911 in the U.S.",
+                "Arrange clinical evaluation"
+              ],
+              "correct_matches": [
+                {
+                  "option": "Unclear ingredient overlap",
+                  "category": "Ask a pharmacist before combining"
+                },
+                {
+                  "option": "Persistent worsening symptom",
+                  "category": "Arrange clinical evaluation"
+                },
+                {
+                  "option": "Severe trouble breathing",
+                  "category": "Call 911 in the U.S."
+                }
+              ],
+              "source_ids": [
+                "otc_use",
+                "health_information",
+                "breathing_emergency"
+              ],
+              "answer_mode": "category_assignment"
+            },
+            {
+              "id": "5.4.2",
+              "type": "flags",
+              "prompt": "Select THREE useful things to bring to a medicine discussion.",
+              "scenario": null,
+              "options": [
+                "Known allergies",
+                "Current medication and supplement list",
+                "Only the advertisement’s discount code",
+                "When symptoms began"
+              ],
+              "correct_answer_indices": [
+                0,
+                1,
+                3
+              ],
+              "explanation": "Exact product names and a clear history help professionals identify relevant risks.",
+              "correct_answers": [
+                "Known allergies",
+                "Current medication and supplement list",
+                "When symptoms began"
+              ],
+              "source_ids": [
+                "otc_use",
+                "health_information"
+              ],
+              "answer_mode": "multiple_selection"
+            },
+            {
+              "id": "5.4.3",
+              "type": "choice",
+              "prompt": "Which is the more useful question?",
+              "scenario": null,
+              "options": [
+                "“Is everything safe?”",
+                "“Does this specific product interact with these medicines or my conditions?”",
+                "“Can I skip the label?”"
+              ],
+              "correct_answer_indices": [
+                1
+              ],
+              "explanation": "Specific products and health context allow a more useful answer than a broad safety question.",
+              "correct_answers": [
+                "“Does this specific product interact with these medicines or my conditions?”"
+              ],
+              "source_ids": [
+                "otc_use",
+                "health_information"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "5.4.4",
+              "type": "choice",
+              "prompt": "In this fictional situation, what is the first action?",
+              "scenario": "Someone suddenly has severe trouble breathing. Another person suggests checking supplement reviews first.",
+              "options": [
+                "Call 911 immediately in the United States",
+                "Keep reading reviews",
+                "Wait for a seller to respond"
+              ],
+              "correct_answer_indices": [
+                0
+              ],
+              "explanation": "Sudden severe breathing difficulty needs emergency help. Call 911 in the United States; do not delay to research a product.",
+              "correct_answers": [
+                "Call 911 immediately in the United States"
+              ],
+              "source_ids": [
+                "otc_use",
+                "health_information",
+                "breathing_emergency"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "5.4.5",
+              "type": "choice",
+              "prompt": "Field test: sudden facial or tongue swelling with trouble breathing after a product. Best action?",
+              "scenario": null,
+              "options": [
+                "Call 911 immediately in the U.S.",
+                "Finish a routine appointment form",
+                "Wait for an influencer reply"
+              ],
+              "correct_answer_indices": [
+                0
+              ],
+              "explanation": "This can signal a life-threatening reaction. Seek immediate emergency care.",
+              "correct_answers": [
+                "Call 911 immediately in the U.S."
+              ],
+              "source_ids": [
+                "otc_use",
+                "health_information",
+                "breathing_emergency"
+              ],
+              "answer_mode": "single_selection"
+            }
+          ]
+        },
+        {
+          "id": "5.5",
+          "title": "The Smart Health Consumer",
+          "questions": [
+            {
+              "id": "5.5.1",
+              "type": "flags",
+              "prompt": "Identify THREE warning signs in FocusSpark’s ad.",
+              "scenario": "Fictional FocusSpark promotion: “Guaranteed memory cure.” It claims an FDA-registered factory means the product is approved, and offers testimonials as proof. Company contact details are listed.",
+              "options": [
+                "FDA registered factory means approved product",
+                "Full company contact details",
+                "Guaranteed memory cure",
+                "Testimonials offered as proof"
+              ],
+              "correct_answer_indices": [
+                0,
+                2,
+                3
+              ],
+              "explanation": "The promise, regulatory leap, and testimonial evidence all deserve scrutiny. Contact details alone do not validate the claims.",
+              "correct_answers": [
+                "FDA registered factory means approved product",
+                "Guaranteed memory cure",
+                "Testimonials offered as proof"
+              ],
+              "source_ids": [
+                "otc_use",
+                "health_information",
+                "health_ads",
+                "supplements",
+                "approval"
+              ],
+              "answer_mode": "multiple_selection"
+            },
+            {
+              "id": "5.5.2",
+              "type": "trail",
+              "prompt": "Put this fictional citation trail in the order followed, starting with the post.",
+              "scenario": "Follow FocusSpark’s claim to its fictional 18-person uncontrolled two-week study. The report does not establish a cure. In this exercise, the post cites a news article; the article cites a university press release; the release cites the original research paper. There are no real links to open.",
+              "options": [
+                "University press release",
+                "Original research paper",
+                "Viral post",
+                "News article"
+              ],
+              "correct_answer_indices": [
+                2,
+                3,
+                0,
+                1
+              ],
+              "explanation": "This is the supplied citation route, not a rule for every article. Reaching the original paper lets you inspect its methods; it does not establish that the claim is correct.",
+              "correct_answers": [
+                "Viral post",
+                "News article",
+                "University press release",
+                "Original research paper"
+              ],
+              "ordered": true,
+              "source_ids": [
+                "otc_use",
+                "health_information",
+                "health_ads",
+                "supplements",
+                "approval"
+              ],
+              "answer_mode": "ordered_selection"
+            },
+            {
+              "id": "5.5.3",
+              "type": "choice",
+              "prompt": "FocusSpark is a dietary supplement. What does its factory registration tell you?",
+              "scenario": null,
+              "options": [
+                "It does not establish product approval or effectiveness",
+                "The supplement is approved to cure disease",
+                "There are no legal rules"
+              ],
+              "correct_answer_indices": [
+                0
+              ],
+              "explanation": "Supplement regulation and facility registration do not amount to FDA approval of the product.",
+              "correct_answers": [
+                "It does not establish product approval or effectiveness"
+              ],
+              "source_ids": [
+                "otc_use",
+                "health_information",
+                "health_ads",
+                "supplements",
+                "approval"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "5.5.4",
+              "type": "label",
+              "prompt": "Which entry limits ingredient-specific evaluation on this fictional label?",
+              "scenario": null,
+              "options": [
+                "Package count: 30",
+                "Individual herb quantities: not disclosed",
+                "Blend total: 400 mg",
+                "Company contact: listed"
+              ],
+              "correct_answer_indices": [
+                1
+              ],
+              "explanation": "Without individual amounts, dose-specific evaluation is limited. Bring the full label and medication list to a pharmacist.",
+              "correct_answers": [
+                "Individual herb quantities: not disclosed"
+              ],
+              "source_ids": [
+                "otc_use",
+                "health_information",
+                "supplements",
+                "health_ads",
+                "approval"
+              ],
+              "answer_mode": "single_selection"
+            },
+            {
+              "id": "5.5.5",
+              "type": "choice",
+              "prompt": "Final field test: what is the most responsible decision?",
+              "scenario": "Fictional FocusSpark is a supplement advertised as a guaranteed memory cure. Its support is an 18-person uncontrolled two-week study, testimonials, and a factory-registration claim. The study did not establish a cure; individual herb amounts are not disclosed.",
+              "options": [
+                "Buy and replace your current treatment",
+                "Declare that every supplement is fraudulent",
+                "Withhold trust in the cure claim, seek better evidence, and ask a professional about suitability and interactions"
+              ],
+              "correct_answer_indices": [
+                2
+              ],
+              "explanation": "You connected claims, evidence, regulatory meaning, and labels. A good health detective states what is known, what is missing, and which next step is appropriate.",
+              "correct_answers": [
+                "Withhold trust in the cure claim, seek better evidence, and ask a professional about suitability and interactions"
+              ],
+              "source_ids": [
+                "otc_use",
+                "health_information",
+                "health_ads",
+                "supplements",
+                "approval"
+              ],
+              "answer_mode": "single_selection"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "health_information",
+      "publisher": "MedlinePlus",
+      "title": "Evaluating Health Information",
+      "url": "https://medlineplus.gov/evaluatinghealthinformation.html",
+      "scope": "Checking authorship, purpose, references, and uncertainty.",
+      "accessed_on": "2026-11-07"
+    },
+    {
+      "id": "health_ads",
+      "publisher": "FTC",
+      "title": "Health Products Compliance Guidance",
+      "url": "https://www.ftc.gov/business-guidance/resources/health-products-compliance-guidance",
+      "scope": "Evidence for advertised express and implied benefits; endorsements; relevance of studies. Staff guidance is not itself a statute.",
+      "accessed_on": "2026-11-07"
+    },
+    {
+      "id": "supplements",
+      "publisher": "FDA",
+      "title": "Questions and Answers on Dietary Supplements",
+      "url": "https://www.fda.gov/food/information-consumers-using-dietary-supplements/questions-and-answers-dietary-supplements",
+      "scope": "Supplement oversight, responsibilities, claims, and limits of premarket approval.",
+      "accessed_on": "2026-11-07"
+    },
+    {
+      "id": "approval",
+      "publisher": "FDA",
+      "title": "Is It Really FDA Approved?",
+      "url": "https://www.fda.gov/consumers/consumer-updates/it-really-fda-approved",
+      "scope": "Different product categories and the limits of approval and registration.",
+      "accessed_on": "2026-11-07"
+    },
+    {
+      "id": "otc_pathways",
+      "publisher": "FDA",
+      "title": "OTC Drug Review Process | OTC Drug Monographs",
+      "url": "https://www.fda.gov/drugs/otc-drug-review-process-otc-drug-monographs",
+      "scope": "Application and monograph routes for nonprescription drugs.",
+      "accessed_on": "2026-11-07"
+    },
+    {
+      "id": "device_clearance",
+      "publisher": "FDA",
+      "title": "Premarket Notification 510(k)",
+      "url": "https://www.fda.gov/medical-devices/premarket-submissions-selecting-and-preparing-correct-submission/premarket-notification-510k",
+      "scope": "Substantial equivalence and the 510(k) pathway.",
+      "accessed_on": "2026-11-07"
+    },
+    {
+      "id": "device_registration",
+      "publisher": "FDA",
+      "title": "How to Study and Market Your Device",
+      "url": "https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance/how-study-and-market-your-device",
+      "scope": "Device registration/listing is distinct from clearance or approval.",
+      "accessed_on": "2026-11-07"
+    },
+    {
+      "id": "drug_label",
+      "publisher": "FDA",
+      "title": "The Over-the-Counter Drug Facts Label",
+      "url": "https://www.fda.gov/drugs/understanding-over-counter-medicines/over-counter-drug-facts-label",
+      "scope": "Sections of an OTC label and the information each provides.",
+      "accessed_on": "2026-11-07"
+    },
+    {
+      "id": "otc_use",
+      "publisher": "FDA",
+      "title": "Over-the-Counter Medicines: What's Right for You?",
+      "url": "https://www.fda.gov/drugs/understanding-over-counter-medicines/over-counter-medicines-whats-right-you",
+      "scope": "OTC access, precautions, ingredient comparison, and medicine-measuring devices.",
+      "accessed_on": "2026-11-07"
+    },
+    {
+      "id": "acetaminophen",
+      "publisher": "FDA",
+      "title": "Don't Overuse Acetaminophen",
+      "url": "https://www.fda.gov/consumers/consumer-updates/dont-overuse-acetaminophen",
+      "scope": "Duplicate ingredient exposure across pain and cold medicines.",
+      "accessed_on": "2026-11-07"
+    },
+    {
+      "id": "breathing_emergency",
+      "publisher": "MedlinePlus",
+      "title": "Breathing Difficulties — First Aid",
+      "url": "https://medlineplus.gov/ency/article/000007.htm",
+      "scope": "Sudden severe breathing difficulty and immediate emergency assistance.",
+      "accessed_on": "2026-11-07"
+    }
+  ],
+  "content_version": "2026-11-07-reviewed-1",
+  "jurisdiction": "US",
+  "language": "en-US",
+  "review": {
+    "status": "Editorial and structural review with authoritative source cross-checks; not clinically validated or professionally signed off.",
+    "reviewed_on": "2026-11-07",
+    "pending": [
+      "Qualified medical/regulatory review before public health-education deployment.",
+      "Usability testing with the intended older-adult population.",
+      "Localize regulation, language, and emergency contact information before non-U.S. deployment."
+    ],
+    "changes": [
+      "Preserved five modules, 25 lessons, 125 question IDs and their order.",
+      "Clarified missing fictional-study context using details already in the original question bank.",
+      "Replaced the emergency pause-and-investigate answer with immediate emergency action.",
+      "Separated emergency situations from routine evaluation in a sorting activity.",
+      "Clarified ambiguous classification labels and added cautious/insufficient-detail examples.",
+      "Reordered answer/category positions with all answer keys regenerated.",
+      "Clarified FTC question as supplement advertising, not all health-product advertising.",
+      "Clarified fictional citation trails are supplied sequences, not universal paths or live links.",
+      "Renamed the regulation module to avoid suggesting supplements have no regulation.",
+      "Added sources, explicit grading modes, implementation notes, and a review status."
+    ],
+    "question_edits": [
+      {
+        "id": "1.1.1",
+        "fields_changed": [
+          "prompt"
+        ]
+      },
+      {
+        "id": "1.2.2",
+        "fields_changed": [
+          "prompt"
+        ]
+      },
+      {
+        "id": "1.2.3",
+        "fields_changed": [
+          "explanation"
+        ]
+      },
+      {
+        "id": "1.3.3",
+        "fields_changed": [
+          "prompt"
+        ]
+      },
+      {
+        "id": "1.4.2",
+        "fields_changed": [
+          "explanation"
+        ]
+      },
+      {
+        "id": "1.4.4",
+        "fields_changed": [
+          "prompt"
+        ]
+      },
+      {
+        "id": "1.5.1",
+        "fields_changed": [
+          "scenario"
+        ]
+      },
+      {
+        "id": "1.5.3",
+        "fields_changed": [
+          "prompt"
+        ]
+      },
+      {
+        "id": "2.1.3",
+        "fields_changed": [
+          "prompt",
+          "scenario",
+          "explanation"
+        ]
+      },
+      {
+        "id": "2.2.2",
+        "fields_changed": [
+          "prompt"
+        ]
+      },
+      {
+        "id": "2.2.3",
+        "fields_changed": [
+          "scenario"
+        ]
+      },
+      {
+        "id": "2.2.4",
+        "fields_changed": [
+          "scenario"
+        ]
+      },
+      {
+        "id": "2.3.1",
+        "fields_changed": [
+          "prompt",
+          "scenario",
+          "explanation"
+        ]
+      },
+      {
+        "id": "2.4.4",
+        "fields_changed": [
+          "prompt",
+          "scenario",
+          "explanation"
+        ]
+      },
+      {
+        "id": "2.5.1",
+        "fields_changed": [
+          "prompt",
+          "scenario",
+          "explanation"
+        ]
+      },
+      {
+        "id": "2.5.2",
+        "fields_changed": [
+          "prompt",
+          "scenario"
+        ]
+      },
+      {
+        "id": "2.5.3",
+        "fields_changed": [
+          "prompt",
+          "scenario"
+        ]
+      },
+      {
+        "id": "2.5.4",
+        "fields_changed": [
+          "scenario"
+        ]
+      },
+      {
+        "id": "2.5.5",
+        "fields_changed": [
+          "scenario"
+        ]
+      },
+      {
+        "id": "3.1.2",
+        "fields_changed": [
+          "prompt",
+          "scenario",
+          "explanation"
+        ]
+      },
+      {
+        "id": "3.1.3",
+        "fields_changed": [
+          "prompt",
+          "explanation"
+        ]
+      },
+      {
+        "id": "3.2.3",
+        "fields_changed": [
+          "prompt"
+        ]
+      },
+      {
+        "id": "3.3.3",
+        "fields_changed": [
+          "prompt",
+          "scenario",
+          "explanation"
+        ]
+      },
+      {
+        "id": "3.4.4",
+        "fields_changed": [
+          "prompt"
+        ]
+      },
+      {
+        "id": "3.5.4",
+        "fields_changed": [
+          "prompt"
+        ]
+      },
+      {
+        "id": "4.2.3",
+        "fields_changed": [
+          "scenario"
+        ]
+      },
+      {
+        "id": "4.2.4",
+        "fields_changed": [
+          "prompt",
+          "scenario",
+          "explanation"
+        ]
+      },
+      {
+        "id": "4.3.3",
+        "fields_changed": [
+          "prompt"
+        ]
+      },
+      {
+        "id": "4.4.1",
+        "fields_changed": [
+          "type"
+        ]
+      },
+      {
+        "id": "4.4.5",
+        "fields_changed": [
+          "explanation"
+        ]
+      },
+      {
+        "id": "5.1.3",
+        "fields_changed": [
+          "prompt",
+          "scenario",
+          "explanation"
+        ]
+      },
+      {
+        "id": "5.2.3",
+        "fields_changed": [
+          "prompt"
+        ]
+      },
+      {
+        "id": "5.3.2",
+        "fields_changed": [
+          "prompt",
+          "explanation"
+        ]
+      },
+      {
+        "id": "5.3.3",
+        "fields_changed": [
+          "prompt"
+        ]
+      },
+      {
+        "id": "5.4.4",
+        "fields_changed": [
+          "type",
+          "prompt",
+          "scenario",
+          "explanation"
+        ]
+      },
+      {
+        "id": "5.5.1",
+        "fields_changed": [
+          "scenario"
+        ]
+      },
+      {
+        "id": "5.5.2",
+        "fields_changed": [
+          "prompt",
+          "scenario",
+          "explanation"
+        ]
+      },
+      {
+        "id": "5.5.5",
+        "fields_changed": [
+          "scenario"
+        ]
+      }
+    ]
+  },
+  "implementation_notes": {
+    "integration": "Keep worlds/lessons/questions; use a typed adapter. Additional metadata is optional for rendering but preserve it in the source file.",
+    "accessibility": "Render swipe as large buttons; match/sort as tap-to-assign categories; build/trail as tap-to-order with undo. No required dragging, swiping, timers, or typing.",
+    "grading": {
+      "choice_swipe_label": "Exactly one option index; compare with correct_answer_indices[0].",
+      "flags": "Selected option indices must equal the expected set; extra selections are incorrect.",
+      "match_sort": "For every option i, the selected category index must equal correct_answer_indices[i]; categories can be reused.",
+      "build_trail": "Selected option indices must exactly equal correct_answer_indices in order; unused distractors are allowed."
+    },
+    "feedback": "Show explanation and source links after submission; allow retry and require feedback acknowledgment before proceeding.",
+    "progress": "Use stable IDs for progress; do not treat developer-placeholder completions as completed course lessons. Retain answered question positions on resume.",
+    "content_changes": "Revised wording and keys mean saved correctness should be associated with content_version, rather than blindly reused across revisions.",
+    "question_order": "Preserve question order within lessons; later questions can refer to the lesson topic. Explicit scenario fields should be displayed.",
+    "future_shuffling": "Only shuffle if every option index, category assignment, and ordered answer is remapped consistently. The file already contains reordered answer positions.",
+    "emergency_examples": "Fictional examples, not an emergency service. Never require finishing a lesson before seeking help. U.S. emergency number references must be localized outside the U.S.",
+    "privacy": "Fictional scenarios only; do not request or store real medication lists, diagnoses, allergies, or identifiable patient records."
+  }
+}

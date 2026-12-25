@@ -1,0 +1,17 @@
+{
+  "name": "verihealth-api",
+  "private": true,
+  "type": "module",
+  "description": "VeriHealth backend: POST /api/scan reads a screenshot or photo (Agent 02 capture) and runs the FDA (Agent 03), recall and clinical-evidence (Agent 01) checks.",
+  "engines": {
+    "node": ">=23.6"
+  },
+  "scripts": {
+    "build:deps": "npm --prefix ../../packages/multimodal-capture run build --silent && npm --prefix ../.. run build --silent",
+    "dev": "npm run build:deps && node --watch --env-file-if-exists=.env.local --env-file-if-exists=../../packages/multimodal-capture/.env.local src/server.ts",
+    "start": "npm run build:deps && node --env-file-if-exists=.env.local --env-file-if-exists=../../packages/multimodal-capture/.env.local src/server.ts",
+    "test": "npm run build:deps && node --test test/*.test.ts",
+    "typecheck": "../../node_modules/.bin/tsc -p tsconfig.json",
+    "eval": "npm run build:deps && node --env-file-if-exists=.env.local --env-file-if-exists=../../packages/multimodal-capture/.env.local scripts/eval-research.ts"
+  }
+}

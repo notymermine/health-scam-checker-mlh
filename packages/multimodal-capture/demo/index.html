@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Multimodal Capture Demo</title>
+    <link rel="icon" href="data:," />
+    <style>
+      body {
+        margin: 0;
+        padding: 24px 16px 48px;
+        background: #ffffff;
+        font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      }
+      @media (prefers-color-scheme: dark) {
+        body {
+          background: #14161a;
+          color: #e8eaed;
+        }
+      }
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+        display: grid;
+        gap: 20px;
+      }
+      main > * {
+        min-width: 0;
+      }
+      h1 {
+        font-size: 1.3rem;
+        margin: 0;
+      }
+      pre {
+        font-size: 12px;
+        overflow-x: auto;
+        padding: 12px;
+        border: 1px solid #d8dce2;
+        border-radius: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Health claim capture</h1>
+      <div id="root"></div>
+    </main>
+    <script type="module" src="./main.tsx"></script>
+  </body>
+</html>

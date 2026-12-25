@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "jsx": "react-jsx",
+    "strict": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "types": ["vite/client", "@testing-library/jest-dom"],
+    "paths": {
+      "@health-scam-checker/multimodal-capture/react": ["./packages/multimodal-capture/src/react/index.ts"],
+      "@health-scam-checker/multimodal-capture/styles.css": ["./packages/multimodal-capture/src/react/capture.css"],
+      "@health-scam-checker/multimodal-capture": ["./packages/multimodal-capture/src/index.ts"]
+    }
+  },
+  "include": ["src", "tests", "packages/multimodal-capture/src"]
+}

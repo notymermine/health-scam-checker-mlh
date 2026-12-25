@@ -1,0 +1,60 @@
+{
+  "expo": {
+    "name": "VeriHealth",
+    "slug": "verihealth",
+    "scheme": "verihealth",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0A1424",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.verihealth.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "VeriHealth uses the camera to photograph a product label or ad you want to check.",
+        "NSPhotoLibraryUsageDescription": "VeriHealth opens the screenshot you choose so it can check the health claims in it."
+      }
+    },
+    "android": {
+      "package": "com.verihealth.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0A1424",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-share-intent",
+        {
+          "iosActivationRules": {
+            "NSExtensionActivationSupportsImageWithMaxCount": 1
+          },
+          "iosShareExtensionName": "Scan with VeriHealth",
+          "androidIntentFilters": [
+            "image/*"
+          ]
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "VeriHealth uses the camera to photograph a product label or ad you want to check.",
+          "photosPermission": "VeriHealth opens the screenshot you choose so it can check the health claims in it.",
+          "microphonePermission": false
+        }
+      ],
+      "expo-web-browser",
+      "expo-font",
+      "expo-asset"
+    ]
+  }
+}
