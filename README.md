@@ -2,8 +2,7 @@
 
 ## MLH code sample — Remy Ma
 
-Health Scam Checker was built by a hackathon team. This copy includes the full
-project so reviewers can see how its parts fit together.
+My team built Health Scam Checker for Brown University’s [Hack for Humanity 2026: Mis/Disinformation](https://chrhs.watson.brown.edu/education/hack-humanity/hack-humanity-2026-misdisinformation), organized by the Center for Human Rights and Humanitarian Studies. The project helps people evaluate online health claims. This copy includes the full project so reviewers can see how its parts fit together.
 
 One area I worked on was the React and TypeScript learning app in
 [`apps/learning`](apps/learning). Start with
