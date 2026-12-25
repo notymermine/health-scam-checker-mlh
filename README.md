@@ -137,16 +137,3 @@ Production: https://health-scam-checker.vercel.app (project `health-scam-checker
 - Environment variables (Production + Preview): `AUTH_ORIGIN` (must be the HTTPS origin of the deployment), `VERIHEALTH_INTERNAL_TOKEN` (stored only in the team vault), `VERIHEALTH_REGULATORY_URL`, `REGULATORY_FIXTURES=0`, `LIVE_LOOKUPS` unset.
 - `/learning/` serves a committed prebuilt bundle from `app/public/learning/`. The Vercel build does NOT rebuild `apps/learning`: after changing learning source, run `npm --prefix apps/learning test` and `node scripts/build-learning.mjs` (outputs `dist/learning/`), then copy the fresh `index.html` + `assets/` into `app/public/learning/` (removing stale hashed files) and commit the result with the source change. A merged learning PR without the refreshed artifact leaves production serving the old bundle (observed Nov 8 2026, fixed in PR #21).
 
-
-### AI-use disclosure (competition policy)
-
-
-AI coding assistants were used for code, debugging, tests, and documentation under team direction, per the hackathon's AI policy. Concretely:
-
-- PR #9 (Python honest-findings, six files): patch prepared locally by an AI assistant, applied and pushed via the team's Antigravity setup, independently reviewed before merge.
-- PR #10 (Vercel deployment conversion): prepared locally by an AI assistant, landed through the GitHub web editor after review.
-- PR #11 (honesty test suite): generated with Antigravity, file-verified and fresh-run (77/77) before merge.
-- The Vercel routing fix (`app/api/router.mjs`, the `vercel.json` rewrite) and this Technical Guide were written by an AI assistant operating the team's accounts with authorization.
-
-Product ideas, pitch, and presentation materials are human-authored. Provenance of AI-assisted changes is preserved per change route.
-
